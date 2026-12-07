@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-07T18:00:03.4610545+02:00",
+    "generatedAt":  "2026-12-07T20:00:10.7103705+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -31,6 +31,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "49165"
+                 },
+                 {
+                     "productId":  49228,
+                     "nameAr":  "اكيو جارد 30ك",
+                     "company":  "اوركيديا",
+                     "balance":  0.00,
+                     "publicPrice":  120.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49228"
                  },
                  {
                      "productId":  56588,
@@ -103,6 +113,16 @@
                      "code":  "56150"
                  },
                  {
+                     "productId":  53085,
+                     "nameAr":  "اوميجا 3 بلاس 30 كبسول",
+                     "company":  "سيديكو",
+                     "balance":  0.00,
+                     "publicPrice":  135.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "53085"
+                 },
+                 {
                      "productId":  21391,
                      "nameAr":  "ايزيس كركديه 20 كيس",
                      "company":  "ايزيس",
@@ -161,6 +181,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "4300"
+                 },
+                 {
+                     "productId":  55385,
+                     "nameAr":  "تادانيرفى 20 مجم 4 فيلم",
+                     "company":  "ليللى",
+                     "balance":  0.00,
+                     "publicPrice":  126.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55385"
                  },
                  {
                      "productId":  19200,
@@ -311,6 +341,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56199"
+                 },
+                 {
+                     "productId":  55007,
+                     "nameAr":  "روداكس مساج جل",
+                     "company":  "ايفا فارما",
+                     "balance":  0.00,
+                     "publicPrice":  48.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55007"
                  },
                  {
                      "productId":  49406,
@@ -563,16 +603,6 @@
                      "code":  "36426"
                  },
                  {
-                     "productId":  51725,
-                     "nameAr":  "فلوباديكس 8مجم  20كبسول",
-                     "company":  "ايفا فارما",
-                     "balance":  0.00,
-                     "publicPrice":  null,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "51725"
-                 },
-                 {
                      "productId":  54849,
                      "nameAr":  "فلوباديكس 8مجم  30كبسول",
                      "company":  "ايفا فارما",
@@ -601,6 +631,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57237"
+                 },
+                 {
+                     "productId":  57309,
+                     "nameAr":  "فوميترينات 20/20  30 قرص مغلف",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  98.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57309"
                  },
                  {
                      "productId":  19149,
@@ -893,6 +933,16 @@
                      "code":  "55229"
                  },
                  {
+                     "productId":  54470,
+                     "nameAr":  "اوندالنزا 8 مجم 5 افلام سريعة الزوبان",
+                     "company":  "2 جلاكسو",
+                     "balance":  0.20,
+                     "publicPrice":  265.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "54470"
+                 },
+                 {
                      "productId":  11737,
                      "nameAr":  "فيروساك 100 مجم 5 امبول 5 مل",
                      "company":  "سبيماكو",
@@ -911,6 +961,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "48457"
+                 },
+                 {
+                     "productId":  56056,
+                     "nameAr":  "توتا كال 30قرص",
+                     "company":  "لايف تايم",
+                     "balance":  0.33,
+                     "publicPrice":  150.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56056"
                  },
                  {
                      "productId":  54458,
@@ -1261,6 +1321,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57245"
+                 },
+                 {
+                     "productId":  49984,
+                     "nameAr":  "ميلوكام15مجم30قرص",
+                     "company":  "امون",
+                     "balance":  1.00,
+                     "publicPrice":  54.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49984"
                  },
                  {
                      "productId":  57322,
