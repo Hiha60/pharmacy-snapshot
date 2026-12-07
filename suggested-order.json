@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-07T12:02:45.0037215+02:00",
+    "generatedAt":  "2026-12-07T14:00:03.0284054+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -161,6 +161,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "54162"
+                 },
+                 {
+                     "productId":  55618,
+                     "nameAr":  "بوم شاور جيل 200مل ",
+                     "company":  "غير معرفة",
+                     "balance":  0.00,
+                     "publicPrice":  100.0000,
+                     "orderQty":  2.00,
+                     "groupRank":  0,
+                     "code":  "55618"
                  },
                  {
                      "productId":  55817,
@@ -953,6 +963,16 @@
                      "code":  "54946"
                  },
                  {
+                     "productId":  2317,
+                     "nameAr":  "نيو - بول 10 ملل قطرة",
+                     "company":  "ايبيكو",
+                     "balance":  0.00,
+                     "publicPrice":  23.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "2317"
+                 },
+                 {
                      "productId":  53193,
                      "nameAr":  "ويلميتازون 40 جم كريم",
                      "company":  "هيلث ويل",
@@ -971,6 +991,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57531"
+                 },
+                 {
+                     "productId":  55229,
+                     "nameAr":  "يونيركس 60 ملل  لوسيون",
+                     "company":  "النيل",
+                     "balance":  0.00,
+                     "publicPrice":  120.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55229"
                  },
                  {
                      "productId":  11737,
@@ -1293,6 +1323,16 @@
                      "code":  "55215"
                  },
                  {
+                     "productId":  56173,
+                     "nameAr":  "ميليتوفكس 10 مجم 30 قرص مغلف",
+                     "company":  "ايفا",
+                     "balance":  0.67,
+                     "publicPrice":  204.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56173"
+                 },
+                 {
                      "productId":  47784,
                      "nameAr":  "وان الفا 0.50 ميكرو 30 كبسول",
                      "company":  "ليو مستورد مصريه",
@@ -1353,6 +1393,16 @@
                      "code":  "22157"
                  },
                  {
+                     "productId":  57543,
+                     "nameAr":  "انفينتي كريم جل  تفتيح 50 مل ",
+                     "company":  "غير معرفة",
+                     "balance":  1.00,
+                     "publicPrice":  250.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57543"
+                 },
+                 {
                      "productId":  57176,
                      "nameAr":  "بابلز طبق+معلقة",
                      "company":  "افينت",
@@ -1391,6 +1441,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57324"
+                 },
+                 {
+                     "productId":  49521,
+                     "nameAr":  "فيفيدول هير  كريم 100 جم",
+                     "company":  "ماكرو  جروب",
+                     "balance":  1.00,
+                     "publicPrice":  185.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49521"
                  },
                  {
                      "productId":  19795,
