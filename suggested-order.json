@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-07T14:00:03.0284054+02:00",
+    "generatedAt":  "2026-12-07T16:00:03.2848605+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -91,6 +91,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "49152"
+                 },
+                 {
+                     "productId":  57543,
+                     "nameAr":  "انفينتي كريم جل  تفتيح 50 مل ",
+                     "company":  "غير معرفة",
+                     "balance":  0.00,
+                     "publicPrice":  250.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57543"
                  },
                  {
                      "productId":  56184,
@@ -673,6 +683,16 @@
                      "code":  "19149"
                  },
                  {
+                     "productId":  49521,
+                     "nameAr":  "فيفيدول هير  كريم 100 جم",
+                     "company":  "ماكرو  جروب",
+                     "balance":  0.00,
+                     "publicPrice":  185.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49521"
+                 },
+                 {
                      "productId":  36439,
                      "nameAr":  "كاردورا 1 مجم 21 اقراص",
                      "company":  "فايزر",
@@ -913,16 +933,6 @@
                      "code":  "8897"
                  },
                  {
-                     "productId":  53769,
-                     "nameAr":  "نوستيفيكس 0.5 مجم 2 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  0.00,
-                     "publicPrice":  68.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "53769"
-                 },
-                 {
                      "productId":  12360,
                      "nameAr":  "نيزورال شامبو 60 ملل",
                      "company":  "جانسن سيلاج جى سى",
@@ -1143,6 +1153,16 @@
                      "code":  "47560"
                  },
                  {
+                     "productId":  34695,
+                     "nameAr":  "بارامول 500 مجم 20 اقراص",
+                     "company":  "مصر",
+                     "balance":  0.50,
+                     "publicPrice":  38.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "34695"
+                 },
+                 {
                      "productId":  55562,
                      "nameAr":  "كالتونكس 20قرص ",
                      "company":  "غير معرفة",
@@ -1313,16 +1333,6 @@
                      "code":  "49965"
                  },
                  {
-                     "productId":  55215,
-                     "nameAr":  "ميلجا ادفانس 30 قرص",
-                     "company":  "ايفا فارما",
-                     "balance":  0.67,
-                     "publicPrice":  150.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55215"
-                 },
-                 {
                      "productId":  56173,
                      "nameAr":  "ميليتوفكس 10 مجم 30 قرص مغلف",
                      "company":  "ايفا",
@@ -1393,16 +1403,6 @@
                      "code":  "22157"
                  },
                  {
-                     "productId":  57543,
-                     "nameAr":  "انفينتي كريم جل  تفتيح 50 مل ",
-                     "company":  "غير معرفة",
-                     "balance":  1.00,
-                     "publicPrice":  250.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57543"
-                 },
-                 {
                      "productId":  57176,
                      "nameAr":  "بابلز طبق+معلقة",
                      "company":  "افينت",
@@ -1441,16 +1441,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57324"
-                 },
-                 {
-                     "productId":  49521,
-                     "nameAr":  "فيفيدول هير  كريم 100 جم",
-                     "company":  "ماكرو  جروب",
-                     "balance":  1.00,
-                     "publicPrice":  185.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49521"
                  },
                  {
                      "productId":  19795,
