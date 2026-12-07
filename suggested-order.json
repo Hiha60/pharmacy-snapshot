@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-06T21:45:46.0732470+02:00",
+    "generatedAt":  "2026-12-07T12:02:45.0037215+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -383,6 +383,16 @@
                      "code":  "54786"
                  },
                  {
+                     "productId":  48195,
+                     "nameAr":  "ريد بدون رائحة صغير 300 مل",
+                     "company":  "أتومان",
+                     "balance":  0.00,
+                     "publicPrice":  90.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "48195"
+                 },
+                 {
                      "productId":  56339,
                      "nameAr":  "ريلاكس 300 مجم 30 كبسول",
                      "company":  "الفا كيور",
@@ -471,6 +481,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "15304"
+                 },
+                 {
+                     "productId":  48596,
+                     "nameAr":  "سلفوزنك10 مجم شراب 80 مل",
+                     "company":  "سيد",
+                     "balance":  0.00,
+                     "publicPrice":  22.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "48596"
                  },
                  {
                      "productId":  53601,
@@ -763,16 +783,6 @@
                      "code":  "48721"
                  },
                  {
-                     "productId":  51363,
-                     "nameAr":  "كويتيابين 25مجم20قرص",
-                     "company":  "فيوتشر لين",
-                     "balance":  0.00,
-                     "publicPrice":  null,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "51363"
-                 },
-                 {
                      "productId":  57430,
                      "nameAr":  "كيلاتوب  50 جم كريم",
                      "company":  "ماكرو  جروب",
@@ -793,14 +803,14 @@
                      "code":  "57076"
                  },
                  {
-                     "productId":  26896,
-                     "nameAr":  "لونا زبدة كاكاو بالورد",
-                     "company":  "لونا",
+                     "productId":  53380,
+                     "nameAr":  "لوريال باريس - الفيف - بديل الزيت بالزيت المغذي",
+                     "company":  "غير معرفة",
                      "balance":  0.00,
-                     "publicPrice":  null,
+                     "publicPrice":  160.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "26896"
+                     "code":  "53380"
                  },
                  {
                      "productId":  54524,
@@ -811,6 +821,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "54524"
+                 },
+                 {
+                     "productId":  52757,
+                     "nameAr":  "ليفيكتام 120 مل شراب",
+                     "company":  "كلافيتا",
+                     "balance":  0.00,
+                     "publicPrice":  83.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "52757"
                  },
                  {
                      "productId":  57077,
@@ -933,14 +953,14 @@
                      "code":  "54946"
                  },
                  {
-                     "productId":  55960,
-                     "nameAr":  "يور ايد  - ان 12 كيس فوار",
-                     "company":  "الفرعونية",
+                     "productId":  53193,
+                     "nameAr":  "ويلميتازون 40 جم كريم",
+                     "company":  "هيلث ويل",
                      "balance":  0.00,
-                     "publicPrice":  38.0000,
+                     "publicPrice":  56.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "55960"
+                     "code":  "53193"
                  },
                  {
                      "productId":  57531,
@@ -1011,16 +1031,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "52861"
-                 },
-                 {
-                     "productId":  55213,
-                     "nameAr":  "ديافلوزيمت 5/1000مجم",
-                     "company":  "غير معرفة",
-                     "balance":  0.33,
-                     "publicPrice":  190.5000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55213"
                  },
                  {
                      "productId":  57105,
@@ -1353,24 +1363,14 @@
                      "code":  "57176"
                  },
                  {
-                     "productId":  57362,
-                     "nameAr":  "بلانكى 150 ملي كريم للاطفال ",
-                     "company":  "فرابى جروب",
+                     "productId":  49286,
+                     "nameAr":  "بورجازون 20 جم كريم",
+                     "company":  "برج",
                      "balance":  1.00,
-                     "publicPrice":  150.0000,
+                     "publicPrice":  35.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "57362"
-                 },
-                 {
-                     "productId":  16255,
-                     "nameAr":  "بنادول اكسترا 24 اقراص",
-                     "company":  "مودرن فارماسوتيكال",
-                     "balance":  1.00,
-                     "publicPrice":  58.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "16255"
+                     "code":  "49286"
                  },
                  {
                      "productId":  50837,
@@ -1391,16 +1391,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57324"
-                 },
-                 {
-                     "productId":  48596,
-                     "nameAr":  "سلفوزنك10 مجم شراب 80 مل",
-                     "company":  "سيد",
-                     "balance":  1.00,
-                     "publicPrice":  22.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "48596"
                  },
                  {
                      "productId":  19795,
@@ -1523,6 +1513,16 @@
                      "code":  "49977"
                  },
                  {
+                     "productId":  55213,
+                     "nameAr":  "ديافلوزيمت 5/1000مجم",
+                     "company":  "غير معرفة",
+                     "balance":  0.33,
+                     "publicPrice":  190.5000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "55213"
+                 },
+                 {
                      "productId":  8431,
                      "nameAr":  "كيوبرون100 ق",
                      "company":  "سكويب",
@@ -1541,16 +1541,6 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "55472"
-                 },
-                 {
-                     "productId":  47731,
-                     "nameAr":  "سيفيديم 1جم 1 فيال",
-                     "company":  "ايبيكو",
-                     "balance":  1.00,
-                     "publicPrice":  53.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "47731"
                  },
                  {
                      "productId":  54595,
