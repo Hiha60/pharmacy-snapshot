@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-08T12:02:45.5474946+02:00",
+    "generatedAt":  "2026-12-08T14:02:50.0266311+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -241,6 +241,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55753"
+                 },
+                 {
+                     "productId":  54611,
+                     "nameAr":  "جاكودان جل 60 جم",
+                     "company":  "كمت فارم",
+                     "balance":  0.00,
+                     "publicPrice":  99.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "54611"
                  },
                  {
                      "productId":  51582,
