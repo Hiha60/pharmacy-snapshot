@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-08T20:00:03.2391086+02:00",
+    "generatedAt":  "2026-12-08T22:02:52.0128508+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -11,6 +11,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57102"
+                 },
+                 {
+                     "productId":  2042,
+                     "nameAr":  "ابيكوفللين125 ملل شراب",
+                     "company":  "ايبيكو",
+                     "balance":  0.00,
+                     "publicPrice":  14.5000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "2042"
                  },
                  {
                      "productId":  54001,
@@ -273,6 +283,16 @@
                      "code":  "51582"
                  },
                  {
+                     "productId":  6944,
+                     "nameAr":  "جينوزول 400 مجم 3 كبسول",
+                     "company":  "فاركو 1",
+                     "balance":  0.00,
+                     "publicPrice":  30.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "6944"
+                 },
+                 {
                      "productId":  54216,
                      "nameAr":  "حياة ميلاتبكس غسول تفتيح منظف 200 مل",
                      "company":  "ماكرو  جروب",
@@ -513,6 +533,16 @@
                      "code":  "53601"
                  },
                  {
+                     "productId":  49078,
+                     "nameAr":  "سوبراكس 400 مجم 5 ك",
+                     "company":  "الحكمة",
+                     "balance":  0.00,
+                     "publicPrice":  159.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49078"
+                 },
+                 {
                      "productId":  48402,
                      "nameAr":  "سوفيناسين 10 مج 20 قرص",
                      "company":  "ماركيرل",
@@ -681,6 +711,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57237"
+                 },
+                 {
+                     "productId":  11288,
+                     "nameAr":  "فولتارين املجل1% 50 جم",
+                     "company":  "جى اس كى",
+                     "balance":  0.00,
+                     "publicPrice":  68.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "11288"
                  },
                  {
                      "productId":  19149,
@@ -1131,6 +1171,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57475"
+                 },
+                 {
+                     "productId":  21954,
+                     "nameAr":  "ديكساميثازون 3 امبول",
+                     "company":  "العامرية",
+                     "balance":  0.67,
+                     "publicPrice":  36.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "21954"
                  },
                  {
                      "productId":  57356,
