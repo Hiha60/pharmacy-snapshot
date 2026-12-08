@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-08T16:02:07.2906205+02:00",
+    "generatedAt":  "2026-12-08T18:00:04.1088726+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -273,6 +273,16 @@
                      "code":  "49298"
                  },
                  {
+                     "productId":  56494,
+                     "nameAr":  "دوليبران 1 جم 20 قرص",
+                     "company":  "افينتس C.H.C",
+                     "balance":  0.00,
+                     "publicPrice":  60.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56494"
+                 },
+                 {
                      "productId":  14736,
                      "nameAr":  "ديباكين كورونو 500 مجم 30 ق",
                      "company":  "سانوفى سينثيلابو",
@@ -463,6 +473,16 @@
                      "code":  "48402"
                  },
                  {
+                     "productId":  21259,
+                     "nameAr":  "سيبروسين 750 مجم 10 اقراص",
+                     "company":  "ايبيكو",
+                     "balance":  0.00,
+                     "publicPrice":  68.5000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "21259"
+                 },
+                 {
                      "productId":  44159,
                      "nameAr":  "سيدامكس 250 مجم20 اقراص",
                      "company":  "سيد",
@@ -521,6 +541,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "54502"
+                 },
+                 {
+                     "productId":  57363,
+                     "nameAr":  "شان يوريا 30% كريم 200 مل",
+                     "company":  "ماكرو  جروب",
+                     "balance":  0.00,
+                     "publicPrice":  320.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57363"
                  },
                  {
                      "productId":  47686,
@@ -951,6 +981,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "25985"
+                 },
+                 {
+                     "productId":  47490,
+                     "nameAr":  "ديمرا 20قرص",
+                     "company":  "اكتوبر فارما",
+                     "balance":  0.50,
+                     "publicPrice":  70.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47490"
                  },
                  {
                      "productId":  52728,
