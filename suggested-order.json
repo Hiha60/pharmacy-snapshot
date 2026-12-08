@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-07T22:00:04.4531286+02:00",
+    "generatedAt":  "2026-12-08T12:02:45.5474946+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -383,16 +383,6 @@
                      "code":  "49406"
                  },
                  {
-                     "productId":  49291,
-                     "nameAr":  "روماتيزين30 جم",
-                     "company":  "ميدزين",
-                     "balance":  0.00,
-                     "publicPrice":  35.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49291"
-                 },
-                 {
                      "productId":  9495,
                      "nameAr":  "ريباريل 40 جم ن جل",
                      "company":  "سيد",
@@ -481,16 +471,6 @@
                      "orderQty":  2.00,
                      "groupRank":  0,
                      "code":  "26614"
-                 },
-                 {
-                     "productId":  55677,
-                     "nameAr":  "ستار فييل صابونه حب شباب 100 جم",
-                     "company":  "باركفيل",
-                     "balance":  0.00,
-                     "publicPrice":  65.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55677"
                  },
                  {
                      "productId":  20617,
@@ -733,6 +713,16 @@
                      "code":  "57144"
                  },
                  {
+                     "productId":  56081,
+                     "nameAr":  "كلافيموكس1 جم 12 قرص",
+                     "company":  "غير معرفة",
+                     "balance":  0.00,
+                     "publicPrice":  130.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56081"
+                 },
+                 {
                      "productId":  54828,
                      "nameAr":  "كلوسول محلول  موضعى 50ملل جدييد",
                      "company":  "العامريه اوروبيه",
@@ -763,16 +753,6 @@
                      "code":  "55500"
                  },
                  {
-                     "productId":  48721,
-                     "nameAr":  "كولونا 30 اقراص",
-                     "company":  "راميدا",
-                     "balance":  0.00,
-                     "publicPrice":  69.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "48721"
-                 },
-                 {
                      "productId":  57430,
                      "nameAr":  "كيلاتوب  50 جم كريم",
                      "company":  "ماكرو  جروب",
@@ -781,16 +761,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57430"
-                 },
-                 {
-                     "productId":  57076,
-                     "nameAr":  "لوتيرانول 0.5% مجم  5 جم مرهم عين",
-                     "company":  "الاوروبية المصرية للصناعات الدوائية",
-                     "balance":  0.00,
-                     "publicPrice":  47.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57076"
                  },
                  {
                      "productId":  53380,
@@ -841,6 +811,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57367"
+                 },
+                 {
+                     "productId":  14969,
+                     "nameAr":  "ماكسيليز شراب  100مل",
+                     "company":  "افينتس C.H.C",
+                     "balance":  0.00,
+                     "publicPrice":  80.0000,
+                     "orderQty":  2.00,
+                     "groupRank":  0,
+                     "code":  "14969"
                  },
                  {
                      "productId":  57471,
@@ -1033,16 +1013,6 @@
                      "code":  "54458"
                  },
                  {
-                     "productId":  55744,
-                     "nameAr":  "جوينتا 30قرص",
-                     "company":  "ايفا فارما",
-                     "balance":  0.33,
-                     "publicPrice":  390.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55744"
-                 },
-                 {
                      "productId":  52861,
                      "nameAr":  "حفاضات كبار السن اى نوع  36 قطعه",
                      "company":  "غير معرفة",
@@ -1143,16 +1113,6 @@
                      "code":  "48020"
                  },
                  {
-                     "productId":  57542,
-                     "nameAr":  "الفاديب 600 مجم 30 كبسولة",
-                     "company":  "ايفا فارما",
-                     "balance":  0.67,
-                     "publicPrice":  360.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57542"
-                 },
-                 {
                      "productId":  53466,
                      "nameAr":  "ايراستابكس تريو  40/10/25مجم 30 قرص مغلف",
                      "company":  "مالتىايبكس",
@@ -1241,16 +1201,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "46604"
-                 },
-                 {
-                     "productId":  49965,
-                     "nameAr":  "متروهيلر استنشاق30 كبسولة",
-                     "company":  "العامريه اوروبيه",
-                     "balance":  0.67,
-                     "publicPrice":  172.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49965"
                  },
                  {
                      "productId":  56173,
@@ -1383,26 +1333,6 @@
                      "code":  "57245"
                  },
                  {
-                     "productId":  14969,
-                     "nameAr":  "ماكسيليز شراب  100مل",
-                     "company":  "افينتس C.H.C",
-                     "balance":  1.00,
-                     "publicPrice":  80.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "14969"
-                 },
-                 {
-                     "productId":  57322,
-                     "nameAr":  "نوبايريترون 125مجم 20 فيلم ",
-                     "company":  "ممفيس",
-                     "balance":  1.00,
-                     "publicPrice":  60.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57322"
-                 },
-                 {
                      "productId":  17909,
                      "nameAr":  "هاى بوتنس فورميولا30 كبسول",
                      "company":  "نرهادو",
@@ -1433,26 +1363,6 @@
                      "code":  "57490"
                  },
                  {
-                     "productId":  57119,
-                     "nameAr":  "ايزوكو  100/60 8اقراص",
-                     "company":  "ايفا فارما",
-                     "balance":  3.00,
-                     "publicPrice":  194.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57119"
-                 },
-                 {
-                     "productId":  56680,
-                     "nameAr":  "دوميجا 60/100 مجم 8 قرص",
-                     "company":  "ايفا فارما",
-                     "balance":  4.00,
-                     "publicPrice":  194.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "56680"
-                 },
-                 {
                      "productId":  51474,
                      "nameAr":  "زوركال 40 مج 14 قرص",
                      "company":  "ايه يو جى",
@@ -1471,6 +1381,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "56512"
+                 },
+                 {
+                     "productId":  57076,
+                     "nameAr":  "لوتيرانول 0.5% مجم  5 جم مرهم عين",
+                     "company":  "الاوروبية المصرية للصناعات الدوائية",
+                     "balance":  0.00,
+                     "publicPrice":  47.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "57076"
                  },
                  {
                      "productId":  49977,
@@ -1503,6 +1423,16 @@
                      "code":  "8431"
                  },
                  {
+                     "productId":  57542,
+                     "nameAr":  "الفاديب 600 مجم 30 كبسولة",
+                     "company":  "ايفا فارما",
+                     "balance":  0.67,
+                     "publicPrice":  360.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "57542"
+                 },
+                 {
                      "productId":  55472,
                      "nameAr":  "تيراتام500 مجم 30 قرص",
                      "company":  "الاندلس",
@@ -1511,6 +1441,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "55472"
+                 },
+                 {
+                     "productId":  49965,
+                     "nameAr":  "متروهيلر استنشاق30 كبسولة",
+                     "company":  "العامريه اوروبيه",
+                     "balance":  0.67,
+                     "publicPrice":  172.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "49965"
                  },
                  {
                      "productId":  54595,
