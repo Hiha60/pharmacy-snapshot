@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-09T16:00:03.8840203+02:00",
+    "generatedAt":  "2026-12-09T18:00:04.3547210+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -523,6 +523,16 @@
                      "code":  "48402"
                  },
                  {
+                     "productId":  52856,
+                     "nameAr":  "سولو فريش نقط",
+                     "company":  "اوركيديا",
+                     "balance":  0.00,
+                     "publicPrice":  67.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "52856"
+                 },
+                 {
                      "productId":  44159,
                      "nameAr":  "سيدامكس 250 مجم20 اقراص",
                      "company":  "سيد",
@@ -931,6 +941,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57478"
+                 },
+                 {
+                     "productId":  10702,
+                     "nameAr":  "هيدروكين 200 مجم 20 كبسول",
+                     "company":  "مينافارم",
+                     "balance":  0.00,
+                     "publicPrice":  82.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "10702"
                  },
                  {
                      "productId":  52450,
@@ -1361,6 +1381,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "25835"
+                 },
+                 {
+                     "productId":  53808,
+                     "nameAr":  "بنتابرن  15 جم مرهم موضعي لعلاج الحروق",
+                     "company":  "بنتا ف مصر",
+                     "balance":  2.00,
+                     "publicPrice":  64.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "53808"
                  },
                  {
                      "productId":  57490,
