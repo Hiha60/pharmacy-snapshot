@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-09T20:00:10.7118653+02:00",
+    "generatedAt":  "2026-12-09T22:02:29.4306794+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -313,6 +313,16 @@
                      "code":  "2378"
                  },
                  {
+                     "productId":  57475,
+                     "nameAr":  "ثيوتاسيد ليبوزومال 30 كبسول",
+                     "company":  "ايفا فارما",
+                     "balance":  0.00,
+                     "publicPrice":  295.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57475"
+                 },
+                 {
                      "productId":  55753,
                      "nameAr":  "جابيماش 800 مجم 30ك",
                      "company":  "ماش",
@@ -573,6 +583,16 @@
                      "code":  "56254"
                  },
                  {
+                     "productId":  12260,
+                     "nameAr":  "سيستون 60 اقراص",
+                     "company":  "هيمالايا",
+                     "balance":  0.00,
+                     "publicPrice":  123.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "12260"
+                 },
+                 {
                      "productId":  54118,
                      "nameAr":  "سينسوداين فرشة اسنان مفعول سريع",
                      "company":  "جى اس كى",
@@ -591,6 +611,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "46929"
+                 },
+                 {
+                     "productId":  57033,
+                     "nameAr":  "شارتوريج  40 مجم 28 قرص",
+                     "company":  "سيجما",
+                     "balance":  0.00,
+                     "publicPrice":  134.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57033"
                  },
                  {
                      "productId":  54502,
@@ -923,6 +953,16 @@
                      "code":  "8897"
                  },
                  {
+                     "productId":  55947,
+                     "nameAr":  "نوتوسيل120 ملل  معلق",
+                     "company":  "كيما فارم",
+                     "balance":  0.00,
+                     "publicPrice":  71.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55947"
+                 },
+                 {
                      "productId":  12360,
                      "nameAr":  "نيزورال شامبو 60 ملل",
                      "company":  "جانسن سيلاج جى سى",
@@ -1023,6 +1063,16 @@
                      "code":  "56056"
                  },
                  {
+                     "productId":  48787,
+                     "nameAr":  "تورسيريتك 10 مجم 30 قرص",
+                     "company":  "يوتوبيا",
+                     "balance":  0.33,
+                     "publicPrice":  93.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "48787"
+                 },
+                 {
                      "productId":  54458,
                      "nameAr":  "تورسيريتك 100 مجم 30 قرص",
                      "company":  "يوتوبيا",
@@ -1041,6 +1091,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "52861"
+                 },
+                 {
+                     "productId":  50976,
+                     "nameAr":  "زانوجليد 4\\30مجم 30قرص",
+                     "company":  "ايفا",
+                     "balance":  0.33,
+                     "publicPrice":  102.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "50976"
                  },
                  {
                      "productId":  54840,
@@ -1173,16 +1233,6 @@
                      "code":  "55463"
                  },
                  {
-                     "productId":  57475,
-                     "nameAr":  "ثيوتاسيد ليبوزومال 30 كبسول",
-                     "company":  "ايفا فارما",
-                     "balance":  0.67,
-                     "publicPrice":  295.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57475"
-                 },
-                 {
                      "productId":  55400,
                      "nameAr":  "ديامونركتا 5 مج 30 قرص",
                      "company":  "ايفا فارما",
@@ -1251,6 +1301,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56173"
+                 },
+                 {
+                     "productId":  54183,
+                     "nameAr":  "يوريكودروب 80مجم 30 اقراص",
+                     "company":  "ماركيرل",
+                     "balance":  0.67,
+                     "publicPrice":  123.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "54183"
                  },
                  {
                      "productId":  56089,
