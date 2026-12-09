@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-09T18:00:04.3547210+02:00",
+    "generatedAt":  "2026-12-09T20:00:10.7118653+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -221,6 +221,26 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "48066"
+                 },
+                 {
+                     "productId":  18087,
+                     "nameAr":  "بريزولين 15 مل قطرة عين",
+                     "company":  "القاهرة",
+                     "balance":  0.00,
+                     "publicPrice":  23.0000,
+                     "orderQty":  3.00,
+                     "groupRank":  0,
+                     "code":  "18087"
+                 },
+                 {
+                     "productId":  53808,
+                     "nameAr":  "بنتابرن  15 جم مرهم موضعي لعلاج الحروق",
+                     "company":  "بنتا ف مصر",
+                     "balance":  0.00,
+                     "publicPrice":  64.0000,
+                     "orderQty":  2.00,
+                     "groupRank":  0,
+                     "code":  "53808"
                  },
                  {
                      "productId":  55618,
@@ -453,6 +473,16 @@
                      "code":  "26874"
                  },
                  {
+                     "productId":  51707,
+                     "nameAr":  "زوركال 20 مج 14 قرص",
+                     "company":  "ايه يو جى",
+                     "balance":  0.00,
+                     "publicPrice":  81.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "51707"
+                 },
+                 {
                      "productId":  43317,
                      "nameAr":  "زيت شعر دابر املا 300 ملل",
                      "company":  "دابر املا",
@@ -521,16 +551,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "48402"
-                 },
-                 {
-                     "productId":  52856,
-                     "nameAr":  "سولو فريش نقط",
-                     "company":  "اوركيديا",
-                     "balance":  0.00,
-                     "publicPrice":  67.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "52856"
                  },
                  {
                      "productId":  44159,
@@ -751,6 +771,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "49053"
+                 },
+                 {
+                     "productId":  51624,
+                     "nameAr":  "كونجى كلير فورت 5 مل قطرة عين",
+                     "company":  "اوركيديا",
+                     "balance":  0.00,
+                     "publicPrice":  40.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "51624"
                  },
                  {
                      "productId":  48064,
@@ -1263,6 +1293,16 @@
                      "code":  "22157"
                  },
                  {
+                     "productId":  51627,
+                     "nameAr":  "بليموكورت 0.5 مجم  مل 20 فيال",
+                     "company":  "دريمكس-فارما اوفرسيز",
+                     "balance":  0.90,
+                     "publicPrice":  752.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "51627"
+                 },
+                 {
                      "productId":  51628,
                      "nameAr":  "بليموكورت 0.25مجم  مل 20 فيال",
                      "company":  "استرا زينيكا",
@@ -1381,16 +1421,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "25835"
-                 },
-                 {
-                     "productId":  53808,
-                     "nameAr":  "بنتابرن  15 جم مرهم موضعي لعلاج الحروق",
-                     "company":  "بنتا ف مصر",
-                     "balance":  2.00,
-                     "publicPrice":  64.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "53808"
                  },
                  {
                      "productId":  57490,
