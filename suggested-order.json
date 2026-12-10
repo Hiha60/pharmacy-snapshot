@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-10T12:00:13.0745146+02:00",
+    "generatedAt":  "2026-12-10T14:00:10.4609627+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -1311,6 +1311,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57541"
+                 },
+                 {
+                     "productId":  49209,
+                     "nameAr":  "لازيلكتون 50 مجم30 قرص",
+                     "company":  "افينتيس فارما",
+                     "balance":  0.67,
+                     "publicPrice":  126.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49209"
                  },
                  {
                      "productId":  46604,
