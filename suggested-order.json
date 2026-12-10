@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-10T18:00:11.2491259+02:00",
+    "generatedAt":  "2026-12-10T20:00:02.5654433+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -553,6 +553,16 @@
                      "code":  "56254"
                  },
                  {
+                     "productId":  56916,
+                     "nameAr":  "سيلينجينا شامبو ضد القشرة 120مل ",
+                     "company":  "ميجا فارم",
+                     "balance":  0.00,
+                     "publicPrice":  135.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56916"
+                 },
+                 {
                      "productId":  54118,
                      "nameAr":  "سينسوداين فرشة اسنان مفعول سريع",
                      "company":  "جى اس كى",
@@ -653,6 +663,16 @@
                      "code":  "19149"
                  },
                  {
+                     "productId":  52255,
+                     "nameAr":  "فيكوفارتيك بلس 40/12.5مجم 21 قرص مغلف",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  76.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "52255"
+                 },
+                 {
                      "productId":  1,
                      "nameAr":  "كالدينور  بلاستر حرير 3بوصة * 5ياردة",
                      "company":  "الاسكندرية",
@@ -701,6 +721,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "8518"
+                 },
+                 {
+                     "productId":  22708,
+                     "nameAr":  "كوجنتول 20 ق",
+                     "company":  "القاهرة",
+                     "balance":  0.00,
+                     "publicPrice":  40.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "22708"
                  },
                  {
                      "productId":  57430,
@@ -933,14 +963,14 @@
                      "code":  "54840"
                  },
                  {
-                     "productId":  52255,
-                     "nameAr":  "فيكوفارتيك بلس 40/12.5مجم 21 قرص مغلف",
-                     "company":  "ماركيرل",
+                     "productId":  57536,
+                     "nameAr":  "كلافيبيردون 3مجم 30 قرص قابل للتفتت بالفم",
+                     "company":  "ماركيرل1",
                      "balance":  0.33,
-                     "publicPrice":  76.0000,
+                     "publicPrice":  129.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "52255"
+                     "code":  "57536"
                  },
                  {
                      "productId":  47560,
@@ -951,16 +981,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "47560"
-                 },
-                 {
-                     "productId":  22708,
-                     "nameAr":  "كوجنتول 20 ق",
-                     "company":  "القاهرة",
-                     "balance":  0.50,
-                     "publicPrice":  40.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "22708"
                  },
                  {
                      "productId":  52728,
@@ -1083,16 +1103,6 @@
                      "code":  "51457"
                  },
                  {
-                     "productId":  57536,
-                     "nameAr":  "كلافيبيردون 3مجم 30 قرص قابل للتفتت بالفم",
-                     "company":  "ماركيرل1",
-                     "balance":  0.67,
-                     "publicPrice":  129.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57536"
-                 },
-                 {
                      "productId":  57541,
                      "nameAr":  "كوكسينورين 60 مجم اقراص",
                      "company":  "غير معرفة",
@@ -1101,6 +1111,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57541"
+                 },
+                 {
+                     "productId":  52415,
+                     "nameAr":  "كويتيابين200 مجم30قرص",
+                     "company":  "المستقبل",
+                     "balance":  0.67,
+                     "publicPrice":  291.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "52415"
                  },
                  {
                      "productId":  49209,
@@ -1171,6 +1191,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "30786"
+                 },
+                 {
+                     "productId":  55427,
+                     "nameAr":  "هير تونيك 60كبسوله",
+                     "company":  "ماش",
+                     "balance":  0.83,
+                     "publicPrice":  190.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55427"
                  },
                  {
                      "productId":  51627,
