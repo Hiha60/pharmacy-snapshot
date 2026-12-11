@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-11T14:00:13.6005425+02:00",
+    "generatedAt":  "2026-12-11T16:00:10.2014513+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -373,6 +373,16 @@
                      "code":  "55753"
                  },
                  {
+                     "productId":  56137,
+                     "nameAr":  "جلابتيفيا بلاس 50/500 مجم 30 قرص",
+                     "company":  "نوفارتس C H",
+                     "balance":  0.00,
+                     "publicPrice":  153.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56137"
+                 },
+                 {
                      "productId":  51582,
                      "nameAr":  "جليبتس بلس 50..1000 مجم 30 قرص",
                      "company":  "ايفا",
@@ -551,6 +561,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "36833"
+                 },
+                 {
+                     "productId":  56280,
+                     "nameAr":  "زيكلاف 1جم 14 قرص",
+                     "company":  "الحكمة",
+                     "balance":  0.00,
+                     "publicPrice":  151.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56280"
                  },
                  {
                      "productId":  20617,
@@ -933,6 +953,16 @@
                      "code":  "57478"
                  },
                  {
+                     "productId":  57553,
+                     "nameAr":  "نيوتريفل كالسيوم500مجم  30 قرص",
+                     "company":  "نرهادو",
+                     "balance":  0.00,
+                     "publicPrice":  170.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57553"
+                 },
+                 {
                      "productId":  11737,
                      "nameAr":  "فيروساك 100 مجم 5 امبول 5 مل",
                      "company":  "سبيماكو",
@@ -1191,6 +1221,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56089"
+                 },
+                 {
+                     "productId":  10466,
+                     "nameAr":  "كلوزابكس 100 مجم 50 اقراص",
+                     "company":  "مالتىايبكس",
+                     "balance":  0.80,
+                     "publicPrice":  135.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "10466"
                  },
                  {
                      "productId":  13256,
