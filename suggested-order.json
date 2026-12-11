@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-11T20:02:58.1258761+02:00",
+    "generatedAt":  "2026-12-11T22:02:47.9992943+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -123,6 +123,16 @@
                      "code":  "56150"
                  },
                  {
+                     "productId":  6544,
+                     "nameAr":  "ايرونيل120 ملل شراب",
+                     "company":  "سيديكو",
+                     "balance":  0.00,
+                     "publicPrice":  29.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "6544"
+                 },
+                 {
                      "productId":  21391,
                      "nameAr":  "ايزيس كركديه 20 كيس",
                      "company":  "ايزيس",
@@ -151,6 +161,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "48138"
+                 },
+                 {
+                     "productId":  40038,
+                     "nameAr":  "بانثينول 20جم  كريم",
+                     "company":  "النيل",
+                     "balance":  0.00,
+                     "publicPrice":  45.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "40038"
                  },
                  {
                      "productId":  55029,
