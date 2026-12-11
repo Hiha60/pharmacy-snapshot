@@ -1,7 +1,17 @@
 {
-    "generatedAt":  "2026-12-11T12:02:31.0191138+02:00",
+    "generatedAt":  "2026-12-11T14:00:13.6005425+02:00",
     "branch":  "all",
     "rows":  [
+                 {
+                     "productId":  55830,
+                     "nameAr":  "  بيدياميل 1 اطفال 450 جم بودر",
+                     "company":  "نستلة",
+                     "balance":  0.00,
+                     "publicPrice":  399.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55830"
+                 },
                  {
                      "productId":  56947,
                      "nameAr":  " بلومفيل 30 كبسول برطمان",
@@ -1063,6 +1073,16 @@
                      "code":  "55463"
                  },
                  {
+                     "productId":  52590,
+                     "nameAr":  "تورسيريتك 5 مجم 30 قرص",
+                     "company":  "يوتوبيا",
+                     "balance":  0.67,
+                     "publicPrice":  60.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "52590"
+                 },
+                 {
                      "productId":  55400,
                      "nameAr":  "ديامونركتا 5 مج 30 قرص",
                      "company":  "ايفا فارما",
@@ -1191,6 +1211,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "30786"
+                 },
+                 {
+                     "productId":  27581,
+                     "nameAr":  "فلدين حقن عضل 20مجم6امبول",
+                     "company":  "فايزر",
+                     "balance":  0.83,
+                     "publicPrice":  90.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "27581"
                  },
                  {
                      "productId":  55427,
