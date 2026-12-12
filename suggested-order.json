@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-12T12:00:16.2131682+02:00",
+    "generatedAt":  "2026-12-12T14:00:14.3083774+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -443,6 +443,16 @@
                      "code":  "18390"
                  },
                  {
+                     "productId":  21347,
+                     "nameAr":  "زيثرون 500 مجم 5 اقراص",
+                     "company":  "امون",
+                     "balance":  0.00,
+                     "publicPrice":  86.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "21347"
+                 },
+                 {
                      "productId":  56280,
                      "nameAr":  "زيكلاف 1جم 14 قرص",
                      "company":  "الحكمة",
@@ -853,6 +863,26 @@
                      "code":  "57536"
                  },
                  {
+                     "productId":  48119,
+                     "nameAr":  "ارثروفاست 150مجم 14 قرص",
+                     "company":  "نوفارتس",
+                     "balance":  0.50,
+                     "publicPrice":  120.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "48119"
+                 },
+                 {
+                     "productId":  50673,
+                     "nameAr":  "تيراتام500 اكس ار  مجم 20 قرص",
+                     "company":  "الاندلس",
+                     "balance":  0.50,
+                     "publicPrice":  148.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "50673"
+                 },
+                 {
                      "productId":  56616,
                      "nameAr":  "فوناسيدان 20 مجم 28 قرص",
                      "company":  "امون",
@@ -1013,6 +1043,16 @@
                      "code":  "52415"
                  },
                  {
+                     "productId":  56163,
+                     "nameAr":  "كيتوفان 50 جم 30كبسول",
+                     "company":  "العامرية",
+                     "balance":  0.67,
+                     "publicPrice":  45.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56163"
+                 },
+                 {
                      "productId":  30723,
                      "nameAr":  "بانادول اكسترا  48 قرص",
                      "company":  "سميث كلاين بيكام",
@@ -1141,6 +1181,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "50837"
+                 },
+                 {
+                     "productId":  54502,
+                     "nameAr":  "شان كريم مرطب  120 مل",
+                     "company":  "باركفيل",
+                     "balance":  1.00,
+                     "publicPrice":  175.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "54502"
                  },
                  {
                      "productId":  56488,
