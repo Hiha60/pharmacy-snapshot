@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-12T20:02:34.3466010+02:00",
+    "generatedAt":  "2026-12-12T22:02:56.1594767+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -251,6 +251,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "52808"
+                 },
+                 {
+                     "productId":  56693,
+                     "nameAr":  "توب هير لوشن انفينتي 120مل 1+1",
+                     "company":  "غير معرفة",
+                     "balance":  0.00,
+                     "publicPrice":  180.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56693"
                  },
                  {
                      "productId":  2378,
@@ -703,6 +713,16 @@
                      "code":  "57545"
                  },
                  {
+                     "productId":  26752,
+                     "nameAr":  "ميوكوبكت120مللى شراب",
+                     "company":  "النيل",
+                     "balance":  0.00,
+                     "publicPrice":  33.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "26752"
+                 },
+                 {
                      "productId":  2722,
                      "nameAr":  "ميوكوجيل 180 ملل شراب",
                      "company":  "ايبيكو",
@@ -873,6 +893,16 @@
                      "code":  "55381"
                  },
                  {
+                     "productId":  55593,
+                     "nameAr":  "ستيديفيوتال  24 مجم 40 قرص",
+                     "company":  "المستقبل",
+                     "balance":  0.50,
+                     "publicPrice":  144.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55593"
+                 },
+                 {
                      "productId":  47987,
                      "nameAr":  "فالبوايست اس ار20قرص 20%",
                      "company":  "نترنشونال2",
@@ -1003,6 +1033,16 @@
                      "code":  "55400"
                  },
                  {
+                     "productId":  56300,
+                     "nameAr":  "سيانوهيبتان 2 ملل 6 امبول",
+                     "company":  "سيجماتك",
+                     "balance":  0.67,
+                     "publicPrice":  114.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56300"
+                 },
+                 {
                      "productId":  47590,
                      "nameAr":  "سيكودال 3مجم 30قرص",
                      "company":  "دلتافارم",
@@ -1081,6 +1121,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57043"
+                 },
+                 {
+                     "productId":  48956,
+                     "nameAr":  "نانازوكسيد500مجم 18 قرص",
+                     "company":  "يوتوبيا",
+                     "balance":  0.67,
+                     "publicPrice":  114.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "48956"
                  },
                  {
                      "productId":  30723,
@@ -1261,16 +1311,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56783"
-                 },
-                 {
-                     "productId":  26752,
-                     "nameAr":  "ميوكوبكت120مللى شراب",
-                     "company":  "النيل",
-                     "balance":  1.00,
-                     "publicPrice":  33.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "26752"
                  },
                  {
                      "productId":  17909,
