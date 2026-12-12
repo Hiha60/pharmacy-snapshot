@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-11T22:02:47.9992943+02:00",
+    "generatedAt":  "2026-12-12T12:00:16.2131682+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -233,6 +233,26 @@
                      "code":  "53833"
                  },
                  {
+                     "productId":  47842,
+                     "nameAr":  "ثرومبكس جيل",
+                     "company":  "مينافارم",
+                     "balance":  0.00,
+                     "publicPrice":  77.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47842"
+                 },
+                 {
+                     "productId":  47843,
+                     "nameAr":  "ثرومبكس كريم",
+                     "company":  "مينافارم",
+                     "balance":  0.00,
+                     "publicPrice":  77.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47843"
+                 },
+                 {
                      "productId":  57475,
                      "nameAr":  "ثيوتاسيد ليبوزومال 30 كبسول",
                      "company":  "ايفا فارما",
@@ -261,6 +281,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56137"
+                 },
+                 {
+                     "productId":  47723,
+                     "nameAr":  "جينوكونازول 80 لبوس مهبلى",
+                     "company":  "مالتىايبكس",
+                     "balance":  0.00,
+                     "publicPrice":  53.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47723"
                  },
                  {
                      "productId":  54216,
@@ -391,16 +421,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "26874"
-                 },
-                 {
-                     "productId":  43317,
-                     "nameAr":  "زيت شعر دابر املا 300 ملل",
-                     "company":  "دابر املا",
-                     "balance":  0.00,
-                     "publicPrice":  120.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "43317"
                  },
                  {
                      "productId":  36833,
@@ -541,6 +561,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "52901"
+                 },
+                 {
+                     "productId":  53008,
+                     "nameAr":  "فياترازو  لبوس مهبلي 80 جم",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  53.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "53008"
                  },
                  {
                      "productId":  19149,
@@ -803,6 +833,16 @@
                      "code":  "52861"
                  },
                  {
+                     "productId":  55696,
+                     "nameAr":  "ديجليفلوز 10 مجم 30قرص",
+                     "company":  "استرا زينيكا",
+                     "balance":  0.33,
+                     "publicPrice":  318.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55696"
+                 },
+                 {
                      "productId":  57536,
                      "nameAr":  "كلافيبيردون 3مجم 30 قرص قابل للتفتت بالفم",
                      "company":  "ماركيرل1",
@@ -821,6 +861,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56616"
+                 },
+                 {
+                     "productId":  53935,
+                     "nameAr":  "نيكسيكيور  40 مجم 20 قرص",
+                     "company":  "زيتفارم2",
+                     "balance":  0.50,
+                     "publicPrice":  152.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "53935"
                  },
                  {
                      "productId":  52728,
@@ -881,6 +931,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "52590"
+                 },
+                 {
+                     "productId":  49866,
+                     "nameAr":  "جلوكوفاج  أكس أر 1000 مجم 30 قرص",
+                     "company":  "وازيس",
+                     "balance":  0.67,
+                     "publicPrice":  150.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49866"
                  },
                  {
                      "productId":  55400,
