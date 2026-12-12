@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-12T18:00:12.4772365+02:00",
+    "generatedAt":  "2026-12-12T20:02:34.3466010+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -11,6 +11,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56947"
+                 },
+                 {
+                     "productId":  5,
+                     "nameAr":  "N.R LIP PENCIL NO.  07",
+                     "company":  "نينا ريتشي",
+                     "balance":  0.00,
+                     "publicPrice":  null,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "5"
                  },
                  {
                      "productId":  57102,
@@ -143,6 +153,16 @@
                      "code":  "56150"
                  },
                  {
+                     "productId":  11277,
+                     "nameAr":  "اوتريفين بيبى سالين15م",
+                     "company":  "نوفارتس C H",
+                     "balance":  0.00,
+                     "publicPrice":  20.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "11277"
+                 },
+                 {
                      "productId":  21391,
                      "nameAr":  "ايزيس كركديه 20 كيس",
                      "company":  "ايزيس",
@@ -171,6 +191,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "48138"
+                 },
+                 {
+                     "productId":  53186,
+                     "nameAr":  "بروباميثون كريم",
+                     "company":  "اي جي بي اي",
+                     "balance":  0.00,
+                     "publicPrice":  30.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "53186"
                  },
                  {
                      "productId":  55553,
@@ -733,6 +763,26 @@
                      "code":  "11737"
                  },
                  {
+                     "productId":  49966,
+                     "nameAr":  "ايمايتوبرايد 30اقراص",
+                     "company":  "ايما فارم",
+                     "balance":  0.33,
+                     "publicPrice":  48.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49966"
+                 },
+                 {
+                     "productId":  31520,
+                     "nameAr":  "بروفين 600 مج 30 قرص",
+                     "company":  "ابوت محلى",
+                     "balance":  0.33,
+                     "publicPrice":  99.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "31520"
+                 },
+                 {
                      "productId":  54458,
                      "nameAr":  "تورسيريتك 100 مجم 30 قرص",
                      "company":  "يوتوبيا",
@@ -803,6 +853,26 @@
                      "code":  "50673"
                  },
                  {
+                     "productId":  50833,
+                     "nameAr":  "دوكسيرازول 60 مجم 14 كبسولة",
+                     "company":  "الحكمة",
+                     "balance":  0.50,
+                     "publicPrice":  101.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "50833"
+                 },
+                 {
+                     "productId":  55381,
+                     "nameAr":  "ديكلاك 150 مجم  20اقراص",
+                     "company":  "ساندوز",
+                     "balance":  0.50,
+                     "publicPrice":  132.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55381"
+                 },
+                 {
                      "productId":  47987,
                      "nameAr":  "فالبوايست اس ار20قرص 20%",
                      "company":  "نترنشونال2",
@@ -861,6 +931,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55460"
+                 },
+                 {
+                     "productId":  47615,
+                     "nameAr":  "اكساميد 10مجم  30 اقراص",
+                     "company":  "مالتىايبكس",
+                     "balance":  0.67,
+                     "publicPrice":  117.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47615"
                  },
                  {
                      "productId":  56182,
@@ -1093,6 +1173,26 @@
                      "code":  "51628"
                  },
                  {
+                     "productId":  54739,
+                     "nameAr":  "أفيروثيازيد  5 . 12.5 . 40 مجم 30 قرص مغلف",
+                     "company":  "افيروس فارم",
+                     "balance":  1.00,
+                     "publicPrice":  123.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "54739"
+                 },
+                 {
+                     "productId":  57437,
+                     "nameAr":  "انتروجرمينا بلس 4مليار / 5مل  10 امبول",
+                     "company":  "غير معرفة",
+                     "balance":  1.00,
+                     "publicPrice":  260.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57437"
+                 },
+                 {
                      "productId":  57176,
                      "nameAr":  "بابلز طبق+معلقة",
                      "company":  "افينت",
@@ -1161,6 +1261,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56783"
+                 },
+                 {
+                     "productId":  26752,
+                     "nameAr":  "ميوكوبكت120مللى شراب",
+                     "company":  "النيل",
+                     "balance":  1.00,
+                     "publicPrice":  33.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "26752"
                  },
                  {
                      "productId":  17909,
