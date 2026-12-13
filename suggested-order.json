@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-13T16:03:01.9620485+02:00",
+    "generatedAt":  "2026-12-13T18:00:07.1887717+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -41,6 +41,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "54001"
+                 },
+                 {
+                     "productId":  49108,
+                     "nameAr":  "ازارجا نقط للعين",
+                     "company":  "نوفارتس",
+                     "balance":  0.00,
+                     "publicPrice":  192.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49108"
                  },
                  {
                      "productId":  49224,
@@ -533,6 +543,16 @@
                      "code":  "54502"
                  },
                  {
+                     "productId":  57363,
+                     "nameAr":  "شان يوريا 30% كريم 200 مل",
+                     "company":  "ماكرو  جروب",
+                     "balance":  0.00,
+                     "publicPrice":  320.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57363"
+                 },
+                 {
                      "productId":  47686,
                      "nameAr":  "فاكتو  30  مرهم",
                      "company":  "ايه يو جى",
@@ -641,6 +661,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "3306"
+                 },
+                 {
+                     "productId":  51591,
+                     "nameAr":  "كوليروز 10  مجم 21 قرص",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  102.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "51591"
                  },
                  {
                      "productId":  51874,
@@ -883,6 +913,26 @@
                      "code":  "56653"
                  },
                  {
+                     "productId":  56648,
+                     "nameAr":  "جينو كومبوند 20 قرص",
+                     "company":  "ايفا فارما",
+                     "balance":  0.50,
+                     "publicPrice":  258.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56648"
+                 },
+                 {
+                     "productId":  50284,
+                     "nameAr":  "كاندلكان 16بلس مجم 14 اقراص",
+                     "company":  "المستقبل",
+                     "balance":  0.50,
+                     "publicPrice":  74.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "50284"
+                 },
+                 {
                      "productId":  52728,
                      "nameAr":  "الفاكليناميسين 300مجم 5 امبول",
                      "company":  "روتابيوجين",
@@ -981,6 +1031,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57043"
+                 },
+                 {
+                     "productId":  17909,
+                     "nameAr":  "هاى بوتنس فورميولا30 كبسول",
+                     "company":  "نرهادو",
+                     "balance":  0.67,
+                     "publicPrice":  150.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "17909"
                  },
                  {
                      "productId":  30723,
@@ -1151,16 +1211,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56783"
-                 },
-                 {
-                     "productId":  17909,
-                     "nameAr":  "هاى بوتنس فورميولا30 كبسول",
-                     "company":  "نرهادو",
-                     "balance":  1.00,
-                     "publicPrice":  150.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "17909"
                  },
                  {
                      "productId":  47800,
