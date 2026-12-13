@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-12T22:02:56.1594767+02:00",
+    "generatedAt":  "2026-12-13T12:00:12.1943579+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -123,6 +123,16 @@
                      "code":  "49152"
                  },
                  {
+                     "productId":  56808,
+                     "nameAr":  "اندوفيمبامايد 10مجم 100ملي شراب ",
+                     "company":  "الاندلس",
+                     "balance":  0.00,
+                     "publicPrice":  71.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56808"
+                 },
+                 {
                      "productId":  57543,
                      "nameAr":  "انفينتي كريم جل  تفتيح 50 مل ",
                      "company":  "غير معرفة",
@@ -193,6 +203,16 @@
                      "code":  "48138"
                  },
                  {
+                     "productId":  57397,
+                     "nameAr":  "بانادول 100 ملل معلق",
+                     "company":  "ايبيكو",
+                     "balance":  0.00,
+                     "publicPrice":  53.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57397"
+                 },
+                 {
                      "productId":  53186,
                      "nameAr":  "بروباميثون كريم",
                      "company":  "اي جي بي اي",
@@ -243,6 +263,16 @@
                      "code":  "54069"
                  },
                  {
+                     "productId":  48009,
+                     "nameAr":  "تراى تكت صابونةمطهرة100جم  20%",
+                     "company":  "ماكرو",
+                     "balance":  0.00,
+                     "publicPrice":  70.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "48009"
+                 },
+                 {
                      "productId":  52808,
                      "nameAr":  "تريسيبا فليكس تتش 100 وحده/ مل 1 قلم 3 مل",
                      "company":  "نوفو نوردسك",
@@ -251,6 +281,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "52808"
+                 },
+                 {
+                     "productId":  57264,
+                     "nameAr":  "تشيكس بريث للاطفال  120مل",
+                     "company":  "دلتا جراند فارما",
+                     "balance":  0.00,
+                     "publicPrice":  100.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57264"
                  },
                  {
                      "productId":  56693,
@@ -863,6 +903,16 @@
                      "code":  "48119"
                  },
                  {
+                     "productId":  56653,
+                     "nameAr":  "بريموكسيزار 400 مجم 10 قرص",
+                     "company":  "فارما كيور",
+                     "balance":  0.50,
+                     "publicPrice":  160.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56653"
+                 },
+                 {
                      "productId":  50673,
                      "nameAr":  "تيراتام500 اكس ار  مجم 20 قرص",
                      "company":  "الاندلس",
@@ -1053,16 +1103,6 @@
                      "code":  "47590"
                  },
                  {
-                     "productId":  56948,
-                     "nameAr":  "صوديوم بايكارب 500مجم 30 قرص",
-                     "company":  "روش دياجنوستيكس",
-                     "balance":  0.67,
-                     "publicPrice":  65.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "56948"
-                 },
-                 {
                      "productId":  56737,
                      "nameAr":  "فبيوريك40 مجم 20اقراص",
                      "company":  "الحكمة",
@@ -1153,6 +1193,16 @@
                      "code":  "56089"
                  },
                  {
+                     "productId":  55006,
+                     "nameAr":  "اوندالنزا 4 مجم 5 افلام سريعة الزوبان",
+                     "company":  "2 جلاكسو",
+                     "balance":  0.80,
+                     "publicPrice":  160.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55006"
+                 },
+                 {
                      "productId":  10466,
                      "nameAr":  "كلوزابكس 100 مجم 50 اقراص",
                      "company":  "مالتىايبكس",
@@ -1241,36 +1291,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57437"
-                 },
-                 {
-                     "productId":  57176,
-                     "nameAr":  "بابلز طبق+معلقة",
-                     "company":  "افينت",
-                     "balance":  1.00,
-                     "publicPrice":  220.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57176"
-                 },
-                 {
-                     "productId":  53808,
-                     "nameAr":  "بنتابرن  15 جم مرهم موضعي لعلاج الحروق",
-                     "company":  "بنتا ف مصر",
-                     "balance":  1.00,
-                     "publicPrice":  111.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "53808"
-                 },
-                 {
-                     "productId":  55618,
-                     "nameAr":  "بوم شاور جيل 200مل ",
-                     "company":  "غير معرفة",
-                     "balance":  1.00,
-                     "publicPrice":  125.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55618"
                  },
                  {
                      "productId":  50837,
@@ -1423,6 +1443,16 @@
                      "code":  "55472"
                  },
                  {
+                     "productId":  56948,
+                     "nameAr":  "صوديوم بايكارب 500مجم 30 قرص",
+                     "company":  "روش دياجنوستيكس",
+                     "balance":  0.67,
+                     "publicPrice":  65.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "56948"
+                 },
+                 {
                      "productId":  49965,
                      "nameAr":  "متروهيلر استنشاق30 كبسولة",
                      "company":  "العامريه اوروبيه",
@@ -1443,6 +1473,16 @@
                      "code":  "56173"
                  },
                  {
+                     "productId":  53808,
+                     "nameAr":  "بنتابرن  15 جم مرهم موضعي لعلاج الحروق",
+                     "company":  "بنتا ف مصر",
+                     "balance":  1.00,
+                     "publicPrice":  111.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "53808"
+                 },
+                 {
                      "productId":  49286,
                      "nameAr":  "بورجازون 20 جم كريم",
                      "company":  "برج",
@@ -1451,6 +1491,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "49286"
+                 },
+                 {
+                     "productId":  55618,
+                     "nameAr":  "بوم شاور جيل 200مل ",
+                     "company":  "غير معرفة",
+                     "balance":  1.00,
+                     "publicPrice":  125.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "55618"
                  },
                  {
                      "productId":  55931,
