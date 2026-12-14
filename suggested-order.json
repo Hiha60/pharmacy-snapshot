@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-14T20:02:43.2515787+02:00",
+    "generatedAt":  "2026-12-14T22:02:28.9417277+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -881,6 +881,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "46335"
+                 },
+                 {
+                     "productId":  51225,
+                     "nameAr":  "اكساريتيك 20 مجم  30 قرص",
+                     "company":  "جلوبال",
+                     "balance":  0.67,
+                     "publicPrice":  141.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "51225"
                  },
                  {
                      "productId":  47903,
