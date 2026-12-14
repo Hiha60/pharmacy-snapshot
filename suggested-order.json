@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-13T22:03:10.9539000+02:00",
+    "generatedAt":  "2026-12-14T12:03:30.9521100+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -83,16 +83,6 @@
                      "code":  "57151"
                  },
                  {
-                     "productId":  57037,
-                     "nameAr":  "امبيافا 750مجم 30 كبسول",
-                     "company":  "امون",
-                     "balance":  0.00,
-                     "publicPrice":  300.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57037"
-                 },
-                 {
                      "productId":  55698,
                      "nameAr":  "انتي كوكس 10 لبوس",
                      "company":  "ادويا",
@@ -101,16 +91,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55698"
-                 },
-                 {
-                     "productId":  49152,
-                     "nameAr":  "انتي كوكس 15 جم 6 امبول",
-                     "company":  "ادويا",
-                     "balance":  0.00,
-                     "publicPrice":  78.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49152"
                  },
                  {
                      "productId":  56808,
@@ -653,16 +633,6 @@
                      "code":  "19149"
                  },
                  {
-                     "productId":  1,
-                     "nameAr":  "كالدينور  بلاستر حرير 3بوصة * 5ياردة",
-                     "company":  "الاسكندرية",
-                     "balance":  0.00,
-                     "publicPrice":  null,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "1"
-                 },
-                 {
                      "productId":  50284,
                      "nameAr":  "كاندلكان 16بلس مجم 14 اقراص",
                      "company":  "المستقبل",
@@ -823,16 +793,6 @@
                      "code":  "49965"
                  },
                  {
-                     "productId":  16419,
-                     "nameAr":  "محلول ملح المتحدون",
-                     "company":  "النصر",
-                     "balance":  0.00,
-                     "publicPrice":  24.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "16419"
-                 },
-                 {
                      "productId":  57551,
                      "nameAr":  "موبيلكس 10 كيس",
                      "company":  "غير معرفة",
@@ -923,6 +883,16 @@
                      "code":  "57250"
                  },
                  {
+                     "productId":  57316,
+                     "nameAr":  "يوريكول بلاس ان  فوار  12  كيس",
+                     "company":  "فاركو 1",
+                     "balance":  0.00,
+                     "publicPrice":  48.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57316"
+                 },
+                 {
                      "productId":  11737,
                      "nameAr":  "فيروساك 100 مجم 5 امبول 5 مل",
                      "company":  "سبيماكو",
@@ -931,16 +901,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "11737"
-                 },
-                 {
-                     "productId":  54458,
-                     "nameAr":  "تورسيريتك 100 مجم 30 قرص",
-                     "company":  "يوتوبيا",
-                     "balance":  0.33,
-                     "publicPrice":  261.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "54458"
                  },
                  {
                      "productId":  52861,
@@ -1343,16 +1303,6 @@
                      "code":  "47800"
                  },
                  {
-                     "productId":  48005,
-                     "nameAr":  "كوبال فيتامين ب12    30 اقراص",
-                     "company":  "جلوبال ناب",
-                     "balance":  1.67,
-                     "publicPrice":  44.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "48005"
-                 },
-                 {
                      "productId":  57490,
                      "nameAr":  "فيوتابان  40 مج فيال",
                      "company":  "تاكيدا استيراد",
@@ -1481,6 +1431,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "55931"
+                 },
+                 {
+                     "productId":  48005,
+                     "nameAr":  "كوبال فيتامين ب12    30 اقراص",
+                     "company":  "جلوبال ناب",
+                     "balance":  1.67,
+                     "publicPrice":  44.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "48005"
                  }
              ]
 }
