@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-17T20:03:06.5579230+02:00",
+    "generatedAt":  "2026-12-17T22:03:06.8061050+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -11,26 +11,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "49224"
-                 },
-                 {
-                     "productId":  38336,
-                     "nameAr":  "الو ايفا كريم شعر بالصبار 100 جم",
-                     "company":  "الو فيرا كايرو",
-                     "balance":  0.00,
-                     "publicPrice":  30.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "38336"
-                 },
-                 {
-                     "productId":  18311,
-                     "nameAr":  "الو ايفا كريم شعر بالعسل 100 جم",
-                     "company":  "ايفا",
-                     "balance":  0.00,
-                     "publicPrice":  25.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "18311"
                  },
                  {
                      "productId":  57037,
@@ -103,6 +83,16 @@
                      "code":  "49690"
                  },
                  {
+                     "productId":  57558,
+                     "nameAr":  "شيبورت 30 كبسولة  ",
+                     "company":  "ريفيتال",
+                     "balance":  0.00,
+                     "publicPrice":  400.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57558"
+                 },
+                 {
                      "productId":  25736,
                      "nameAr":  "فياجرا 100 مجم 4 اقراص",
                      "company":  "فايزر",
@@ -161,6 +151,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57557"
+                 },
+                 {
+                     "productId":  55733,
+                     "nameAr":  "محلول ملح الفتح 0.9% 500 مل ",
+                     "company":  "النصر",
+                     "balance":  0.00,
+                     "publicPrice":  32.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55733"
                  },
                  {
                      "productId":  21380,
@@ -263,6 +263,36 @@
                      "code":  "55920"
                  },
                  {
+                     "productId":  51627,
+                     "nameAr":  "بليموكورت 0.5 مجم  مل 20 فيال",
+                     "company":  "دريمكس-فارما اوفرسيز",
+                     "balance":  0.75,
+                     "publicPrice":  752.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "51627"
+                 },
+                 {
+                     "productId":  38336,
+                     "nameAr":  "الو ايفا كريم شعر بالصبار 100 جم",
+                     "company":  "الو فيرا كايرو",
+                     "balance":  0.00,
+                     "publicPrice":  30.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "38336"
+                 },
+                 {
+                     "productId":  18311,
+                     "nameAr":  "الو ايفا كريم شعر بالعسل 100 جم",
+                     "company":  "ايفا",
+                     "balance":  0.00,
+                     "publicPrice":  25.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "18311"
+                 },
+                 {
                      "productId":  5914,
                      "nameAr":  "بيسلفون شراب 115ملي",
                      "company":  "بورنجر انجلهايم",
@@ -311,16 +341,6 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "57164"
-                 },
-                 {
-                     "productId":  55733,
-                     "nameAr":  "محلول ملح الفتح 0.9% 500 مل ",
-                     "company":  "النصر",
-                     "balance":  0.00,
-                     "publicPrice":  32.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "55733"
                  },
                  {
                      "productId":  36527,
@@ -871,16 +891,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "55427"
-                 },
-                 {
-                     "productId":  51627,
-                     "nameAr":  "بليموكورت 0.5 مجم  مل 20 فيال",
-                     "company":  "دريمكس-فارما اوفرسيز",
-                     "balance":  0.90,
-                     "publicPrice":  752.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "51627"
                  },
                  {
                      "productId":  28645,
