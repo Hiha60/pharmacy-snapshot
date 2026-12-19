@@ -1,7 +1,17 @@
 {
-    "generatedAt":  "2026-12-19T20:00:24.0205755+02:00",
+    "generatedAt":  "2026-12-19T22:00:15.9064205+02:00",
     "branch":  "all",
     "rows":  [
+                 {
+                     "productId":  48964,
+                     "nameAr":  "اكساميد 5مجم 30اقراص",
+                     "company":  "ابكس فارم",
+                     "balance":  0.00,
+                     "publicPrice":  66.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "48964"
+                 },
                  {
                      "productId":  47094,
                      "nameAr":  "اليكا ام كريم 30 جم",
@@ -13,6 +23,16 @@
                      "code":  "47094"
                  },
                  {
+                     "productId":  56958,
+                     "nameAr":  "اوبال فازلين 70 جم ",
+                     "company":  "ايفا",
+                     "balance":  0.00,
+                     "publicPrice":  25.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56958"
+                 },
+                 {
                      "productId":  19462,
                      "nameAr":  "اوكسيمت 15 ملل 0.25 % نقط اطفال",
                      "company":  "الفرعونية",
@@ -21,16 +41,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "19462"
-                 },
-                 {
-                     "productId":  56688,
-                     "nameAr":  "اوميجال الترا 30 كبسول",
-                     "company":  "سيديكو",
-                     "balance":  0.00,
-                     "publicPrice":  null,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "56688"
                  },
                  {
                      "productId":  30723,
@@ -63,6 +73,16 @@
                      "code":  "46924"
                  },
                  {
+                     "productId":  47862,
+                     "nameAr":  "تافاسين 750مجم 5اقراص",
+                     "company":  "الحكمة",
+                     "balance":  0.00,
+                     "publicPrice":  96.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47862"
+                 },
+                 {
                      "productId":  56120,
                      "nameAr":  "جستافيمين 21قرص",
                      "company":  "باير",
@@ -81,6 +101,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "56833"
+                 },
+                 {
+                     "productId":  2354,
+                     "nameAr":  "ديكساترول 5 ملل نقط",
+                     "company":  "ايبيكو",
+                     "balance":  0.00,
+                     "publicPrice":  27.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "2354"
                  },
                  {
                      "productId":  56223,
@@ -153,14 +183,24 @@
                      "code":  "5787"
                  },
                  {
-                     "productId":  48964,
-                     "nameAr":  "اكساميد 5مجم 30اقراص",
-                     "company":  "ابكس فارم",
+                     "productId":  10746,
+                     "nameAr":  "دايسينون 250مجم 2 مل 3 امبول",
+                     "company":  "مينافارم",
                      "balance":  0.33,
-                     "publicPrice":  66.0000,
+                     "publicPrice":  42.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "48964"
+                     "code":  "10746"
+                 },
+                 {
+                     "productId":  8673,
+                     "nameAr":  "اوكتوفينت س ار 4 مجم 20 اقراص",
+                     "company":  "اكتوبر فارما",
+                     "balance":  0.50,
+                     "publicPrice":  24.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "8673"
                  },
                  {
                      "productId":  18823,
@@ -191,6 +231,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "51627"
+                 },
+                 {
+                     "productId":  56415,
+                     "nameAr":  "امباكوزا تريو25/5/1000مجم ممتد المفعول 30 قرص مغلف",
+                     "company":  "ايفا",
+                     "balance":  0.67,
+                     "publicPrice":  396.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56415"
                  },
                  {
                      "productId":  54938,
@@ -253,6 +303,16 @@
                      "code":  "52009"
                  },
                  {
+                     "productId":  56688,
+                     "nameAr":  "اوميجال الترا 30 كبسول",
+                     "company":  "سيديكو",
+                     "balance":  0.00,
+                     "publicPrice":  null,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "56688"
+                 },
+                 {
                      "productId":  46952,
                      "nameAr":  "سيكودال1مجم محلول 30 مل",
                      "company":  "دلتا فارم",
@@ -261,16 +321,6 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "46952"
-                 },
-                 {
-                     "productId":  57558,
-                     "nameAr":  "شيبورت 30 كبسولة  ",
-                     "company":  "ريفيتال",
-                     "balance":  0.00,
-                     "publicPrice":  400.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "57558"
                  },
                  {
                      "productId":  56127,
@@ -293,16 +343,6 @@
                      "code":  "49965"
                  },
                  {
-                     "productId":  55733,
-                     "nameAr":  "محلول ملح الفتح 0.9% 500 مل ",
-                     "company":  "النصر",
-                     "balance":  0.00,
-                     "publicPrice":  32.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "55733"
-                 },
-                 {
                      "productId":  48843,
                      "nameAr":  "هيرو بيبى نيتراديفينس 2 حليب",
                      "company":  "هيرو",
@@ -313,16 +353,6 @@
                      "code":  "48843"
                  },
                  {
-                     "productId":  55468,
-                     "nameAr":  "وينزوكسيب 90 مجم 30 قرص",
-                     "company":  "غير معرفة",
-                     "balance":  0.33,
-                     "publicPrice":  204.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "55468"
-                 },
-                 {
                      "productId":  22370,
                      "nameAr":  "بنتامكس 120 مل شراب",
                      "company":  "الدبيكى",
@@ -331,6 +361,26 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "22370"
+                 },
+                 {
+                     "productId":  57558,
+                     "nameAr":  "شيبورت 30 كبسولة  ",
+                     "company":  "ريفيتال",
+                     "balance":  0.00,
+                     "publicPrice":  400.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  2,
+                     "code":  "57558"
+                 },
+                 {
+                     "productId":  55468,
+                     "nameAr":  "وينزوكسيب 90 مجم 30 قرص",
+                     "company":  "غير معرفة",
+                     "balance":  0.33,
+                     "publicPrice":  204.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  2,
+                     "code":  "55468"
                  },
                  {
                      "productId":  28949,
@@ -611,6 +661,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "57557"
+                 },
+                 {
+                     "productId":  55733,
+                     "nameAr":  "محلول ملح الفتح 0.9% 500 مل ",
+                     "company":  "النصر",
+                     "balance":  0.00,
+                     "publicPrice":  32.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  3,
+                     "code":  "55733"
                  },
                  {
                      "productId":  57551,
