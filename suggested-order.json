@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-21T16:00:25.7465337+02:00",
+    "generatedAt":  "2026-12-21T18:00:32.1937267+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -21,6 +21,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "28477"
+                 },
+                 {
+                     "productId":  29154,
+                     "nameAr":  "ادابالين 30جم جيل",
+                     "company":  "برج",
+                     "balance":  0.00,
+                     "publicPrice":  34.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "29154"
                  },
                  {
                      "productId":  54906,
@@ -123,6 +133,16 @@
                      "code":  "57264"
                  },
                  {
+                     "productId":  47842,
+                     "nameAr":  "ثرومبكس جيل",
+                     "company":  "مينافارم",
+                     "balance":  0.00,
+                     "publicPrice":  77.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47842"
+                 },
+                 {
                      "productId":  56884,
                      "nameAr":  "دينوديفا 21 اقراص",
                      "company":  "باير",
@@ -143,16 +163,6 @@
                      "code":  "56216"
                  },
                  {
-                     "productId":  15304,
-                     "nameAr":  "سريلاك ارز بالحديد 125جم اطفال   الشهر السادس",
-                     "company":  "نستلة",
-                     "balance":  0.00,
-                     "publicPrice":  45.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "15304"
-                 },
-                 {
                      "productId":  21259,
                      "nameAr":  "سيبروسين 750 مجم 10 اقراص",
                      "company":  "ايبيكو",
@@ -161,6 +171,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "21259"
+                 },
+                 {
+                     "productId":  50150,
+                     "nameAr":  "سيبروفلوكساسين 750 مجم  10 اقراص",
+                     "company":  "اورجانون",
+                     "balance":  0.00,
+                     "publicPrice":  89.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "50150"
                  },
                  {
                      "productId":  56948,
@@ -313,6 +333,16 @@
                      "code":  "57260"
                  },
                  {
+                     "productId":  57540,
+                     "nameAr":  "كارتينو بلس 20 كبسولة ",
+                     "company":  "ايفا فارما",
+                     "balance":  0.50,
+                     "publicPrice":  460.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57540"
+                 },
+                 {
                      "productId":  31607,
                      "nameAr":  "اندرال  10  مج 50 قرص",
                      "company":  "استرا محلى",
@@ -423,6 +453,16 @@
                      "code":  "47900"
                  },
                  {
+                     "productId":  15304,
+                     "nameAr":  "سريلاك ارز بالحديد 125جم اطفال   الشهر السادس",
+                     "company":  "نستلة",
+                     "balance":  0.00,
+                     "publicPrice":  45.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "15304"
+                 },
+                 {
                      "productId":  49037,
                      "nameAr":  "سيرازيت 28 قرص",
                      "company":  "MSDسوفيكو",
@@ -511,16 +551,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "57543"
-                 },
-                 {
-                     "productId":  56150,
-                     "nameAr":  "اوبلكس-ان بلس 10لبوس اطفال",
-                     "company":  "ايبيكو",
-                     "balance":  0.00,
-                     "publicPrice":  32.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "56150"
                  },
                  {
                      "productId":  49288,
