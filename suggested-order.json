@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-21T14:00:34.4908955+02:00",
+    "generatedAt":  "2026-12-21T16:00:25.7465337+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -123,6 +123,26 @@
                      "code":  "57264"
                  },
                  {
+                     "productId":  56884,
+                     "nameAr":  "دينوديفا 21 اقراص",
+                     "company":  "باير",
+                     "balance":  0.00,
+                     "publicPrice":  83.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56884"
+                 },
+                 {
+                     "productId":  56216,
+                     "nameAr":  "روتاهيلكس نقط",
+                     "company":  "ايفا فارما",
+                     "balance":  0.00,
+                     "publicPrice":  70.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56216"
+                 },
+                 {
                      "productId":  15304,
                      "nameAr":  "سريلاك ارز بالحديد 125جم اطفال   الشهر السادس",
                      "company":  "نستلة",
@@ -191,6 +211,26 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "39949"
+                 },
+                 {
+                     "productId":  57391,
+                     "nameAr":  "لاكتو 2  حليب  اطفال",
+                     "company":  "لاكتو مصر",
+                     "balance":  0.00,
+                     "publicPrice":  250.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57391"
+                 },
+                 {
+                     "productId":  55506,
+                     "nameAr":  "لزقة ميثيلتكنو 30 فيلم",
+                     "company":  "غير معرفة",
+                     "balance":  0.00,
+                     "publicPrice":  135.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55506"
                  },
                  {
                      "productId":  55947,
@@ -323,6 +363,16 @@
                      "code":  "51628"
                  },
                  {
+                     "productId":  13256,
+                     "nameAr":  "كولشيسين 0.5 جم 100 ق",
+                     "company":  "النصر",
+                     "balance":  0.70,
+                     "publicPrice":  190.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "13256"
+                 },
+                 {
                      "productId":  30488,
                      "nameAr":  "باي بروفنيد 150 مج 20 اقراص",
                      "company":  "سانوفى سينثيلابو",
@@ -331,6 +381,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "30488"
+                 },
+                 {
+                     "productId":  56242,
+                     "nameAr":  "ديندرا 30 قرص",
+                     "company":  "ايفا فارما",
+                     "balance":  1.00,
+                     "publicPrice":  315.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56242"
                  },
                  {
                      "productId":  56958,
