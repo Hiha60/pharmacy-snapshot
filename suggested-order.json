@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-22T16:02:32.2662602+02:00",
+    "generatedAt":  "2026-12-22T18:00:11.2165402+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -51,6 +51,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "5914"
+                 },
+                 {
+                     "productId":  30172,
+                     "nameAr":  "تيربين 15 جم كريم",
+                     "company":  "جلوبال ناب",
+                     "balance":  0.00,
+                     "publicPrice":  16.5000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "30172"
                  },
                  {
                      "productId":  56199,
@@ -123,6 +133,16 @@
                      "code":  "47757"
                  },
                  {
+                     "productId":  49965,
+                     "nameAr":  "متروهيلر استنشاق30 كبسولة",
+                     "company":  "العامريه اوروبيه",
+                     "balance":  0.00,
+                     "publicPrice":  172.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49965"
+                 },
+                 {
                      "productId":  56843,
                      "nameAr":  "هيرو د3  اورال 15 ملل نقط",
                      "company":  "مهن طبية",
@@ -183,16 +203,6 @@
                      "code":  "56212"
                  },
                  {
-                     "productId":  57540,
-                     "nameAr":  "كارتينو بلس 20 كبسولة ",
-                     "company":  "ايفا فارما",
-                     "balance":  0.50,
-                     "publicPrice":  460.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57540"
-                 },
-                 {
                      "productId":  47517,
                      "nameAr":  "مالتى ريلاكس 5مجم 20 قرص",
                      "company":  "مالتىايبكس",
@@ -243,6 +253,16 @@
                      "code":  "49145"
                  },
                  {
+                     "productId":  12108,
+                     "nameAr":  "كلاجون 20 كبسول",
+                     "company":  "ميباكو",
+                     "balance":  1.00,
+                     "publicPrice":  50.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "12108"
+                 },
+                 {
                      "productId":  26524,
                      "nameAr":  "اوليفنت شراب 125مل",
                      "company":  "البرج",
@@ -283,16 +303,6 @@
                      "code":  "57264"
                  },
                  {
-                     "productId":  15304,
-                     "nameAr":  "سريلاك ارز بالحديد 125جم اطفال   الشهر السادس",
-                     "company":  "نستلة",
-                     "balance":  0.00,
-                     "publicPrice":  45.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "15304"
-                 },
-                 {
                      "productId":  4135,
                      "nameAr":  "فيرميزول 200 مجم 30 ملل شراب",
                      "company":  "امون",
@@ -301,6 +311,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "4135"
+                 },
+                 {
+                     "productId":  57540,
+                     "nameAr":  "كارتينو بلس 20 كبسولة ",
+                     "company":  "ايفا فارما",
+                     "balance":  0.50,
+                     "publicPrice":  460.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "57540"
                  },
                  {
                      "productId":  56240,
@@ -361,16 +381,6 @@
                      "orderQty":  1.00,
                      "groupRank":  2,
                      "code":  "47900"
-                 },
-                 {
-                     "productId":  51627,
-                     "nameAr":  "بليموكورت 0.5 مجم  مل 20 فيال",
-                     "company":  "دريمكس-فارما اوفرسيز",
-                     "balance":  0.65,
-                     "publicPrice":  752.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  2,
-                     "code":  "51627"
                  },
                  {
                      "productId":  56947,
@@ -623,16 +633,6 @@
                      "code":  "57557"
                  },
                  {
-                     "productId":  49965,
-                     "nameAr":  "متروهيلر استنشاق30 كبسولة",
-                     "company":  "العامريه اوروبيه",
-                     "balance":  0.00,
-                     "publicPrice":  172.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "49965"
-                 },
-                 {
                      "productId":  55733,
                      "nameAr":  "محلول ملح الفتح 0.9% 500 مل ",
                      "company":  "النصر",
@@ -731,6 +731,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "56653"
+                 },
+                 {
+                     "productId":  51627,
+                     "nameAr":  "بليموكورت 0.5 مجم  مل 20 فيال",
+                     "company":  "دريمكس-فارما اوفرسيز",
+                     "balance":  0.65,
+                     "publicPrice":  752.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  3,
+                     "code":  "51627"
                  },
                  {
                      "productId":  46335,
