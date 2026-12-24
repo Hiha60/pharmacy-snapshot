@@ -1,7 +1,37 @@
 {
-    "generatedAt":  "2026-12-24T16:00:31.2407032+02:00",
+    "generatedAt":  "2026-12-24T18:02:33.5809391+02:00",
     "branch":  "all",
     "rows":  [
+                 {
+                     "productId":  28940,
+                     "nameAr":  "اتور 40 مجم10اقراص",
+                     "company":  "ايبيكو",
+                     "balance":  0.00,
+                     "publicPrice":  106.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "28940"
+                 },
+                 {
+                     "productId":  57262,
+                     "nameAr":  "بلانديولاكس 30ملي نقط بالفم",
+                     "company":  "غير معرفة",
+                     "balance":  0.00,
+                     "publicPrice":  120.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57262"
+                 },
+                 {
+                     "productId":  16255,
+                     "nameAr":  "بنادول اكسترا 24 اقراص",
+                     "company":  "مودرن فارماسوتيكال",
+                     "balance":  0.00,
+                     "publicPrice":  58.0000,
+                     "orderQty":  2.00,
+                     "groupRank":  0,
+                     "code":  "16255"
+                 },
                  {
                      "productId":  30439,
                      "nameAr":  "ترينتال اس ار 20قرص",
@@ -11,6 +41,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "30439"
+                 },
+                 {
+                     "productId":  21352,
+                     "nameAr":  "تكلو 3 شريط  30أقراص",
+                     "company":  "الفا كيور",
+                     "balance":  0.00,
+                     "publicPrice":  81.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "21352"
                  },
                  {
                      "productId":  28270,
@@ -23,6 +63,16 @@
                      "code":  "28270"
                  },
                  {
+                     "productId":  47987,
+                     "nameAr":  "فالبوايست اس ار20قرص 20%",
+                     "company":  "نترنشونال2",
+                     "balance":  0.00,
+                     "publicPrice":  66.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47987"
+                 },
+                 {
                      "productId":  36426,
                      "nameAr":  "فلاجيل 125 مل /5 مل شراب معلق",
                      "company":  "افينتيس فارما",
@@ -33,30 +83,40 @@
                      "code":  "36426"
                  },
                  {
-                     "productId":  4278,
-                     "nameAr":  "يونيبيوتك 500 مجم 5 قرص",
-                     "company":  "هاى فارم",
+                     "productId":  4435,
+                     "nameAr":  "كالهيبارين 5000وحدة3امبول",
+                     "company":  "امون",
                      "balance":  0.00,
-                     "publicPrice":  66.0000,
+                     "publicPrice":  198.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "4278"
+                     "code":  "4435"
                  },
                  {
-                     "productId":  23283,
-                     "nameAr":  "اجنوكاستون 30 اقراص",
-                     "company":  "تكنو ماد",
-                     "balance":  0.33,
-                     "publicPrice":  330.0000,
+                     "productId":  57034,
+                     "nameAr":  "كلاميرو 60ملل شراب",
+                     "company":  "سيجما",
+                     "balance":  0.00,
+                     "publicPrice":  80.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "23283"
+                     "code":  "57034"
+                 },
+                 {
+                     "productId":  57445,
+                     "nameAr":  "نيكسيكيور 2.5 مجم  28 كيس",
+                     "company":  "زيتفارم2",
+                     "balance":  0.00,
+                     "publicPrice":  168.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57445"
                  },
                  {
                      "productId":  52861,
                      "nameAr":  "حفاضات كبار السن اى نوع  36 قطعه",
                      "company":  "غير معرفة",
-                     "balance":  0.33,
+                     "balance":  0.28,
                      "publicPrice":  520.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
@@ -133,16 +193,6 @@
                      "code":  "56702"
                  },
                  {
-                     "productId":  49577,
-                     "nameAr":  "بيمفاست 1 جم",
-                     "company":  "راميدا",
-                     "balance":  2.00,
-                     "publicPrice":  73.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49577"
-                 },
-                 {
                      "productId":  55322,
                      "nameAr":  "ابيكوبريد 20 مجم 20 قرص قابل للذوبان",
                      "company":  "افينتيس فارما",
@@ -183,6 +233,26 @@
                      "code":  "56627"
                  },
                  {
+                     "productId":  4278,
+                     "nameAr":  "يونيبيوتك 500 مجم 5 قرص",
+                     "company":  "هاى فارم",
+                     "balance":  0.00,
+                     "publicPrice":  66.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "4278"
+                 },
+                 {
+                     "productId":  23283,
+                     "nameAr":  "اجنوكاستون 30 اقراص",
+                     "company":  "تكنو ماد",
+                     "balance":  0.33,
+                     "publicPrice":  330.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "23283"
+                 },
+                 {
                      "productId":  47949,
                      "nameAr":  "برونتوجيست400مجم  30 لبوسة",
                      "company":  "ماركيرل",
@@ -193,14 +263,14 @@
                      "code":  "47949"
                  },
                  {
-                     "productId":  16255,
-                     "nameAr":  "بنادول اكسترا 24 اقراص",
-                     "company":  "مودرن فارماسوتيكال",
-                     "balance":  1.00,
-                     "publicPrice":  58.0000,
+                     "productId":  49577,
+                     "nameAr":  "بيمفاست 1 جم",
+                     "company":  "راميدا",
+                     "balance":  2.00,
+                     "publicPrice":  73.0000,
                      "orderQty":  1.00,
                      "groupRank":  1,
-                     "code":  "16255"
+                     "code":  "49577"
                  },
                  {
                      "productId":  56863,
@@ -251,16 +321,6 @@
                      "orderQty":  1.00,
                      "groupRank":  2,
                      "code":  "56212"
-                 },
-                 {
-                     "productId":  57540,
-                     "nameAr":  "كارتينو بلس 20 كبسولة ",
-                     "company":  "ايفا فارما",
-                     "balance":  0.50,
-                     "publicPrice":  460.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  2,
-                     "code":  "57540"
                  },
                  {
                      "productId":  49145,
@@ -611,6 +671,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "56653"
+                 },
+                 {
+                     "productId":  57540,
+                     "nameAr":  "كارتينو بلس 20 كبسولة ",
+                     "company":  "ايفا فارما",
+                     "balance":  0.50,
+                     "publicPrice":  460.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  3,
+                     "code":  "57540"
                  },
                  {
                      "productId":  51627,
