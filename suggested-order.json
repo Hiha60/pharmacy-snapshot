@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-24T20:00:30.6758128+02:00",
+    "generatedAt":  "2026-12-24T22:00:31.9471983+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -233,6 +233,26 @@
                      "code":  "56989"
                  },
                  {
+                     "productId":  55460,
+                     "nameAr":  "ازماكاست  10 مجم 30 قرص",
+                     "company":  "ساندوز",
+                     "balance":  0.99,
+                     "publicPrice":  156.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55460"
+                 },
+                 {
+                     "productId":  57021,
+                     "nameAr":  "فينلاماش 150 مجم 30 قرص",
+                     "company":  "ماش",
+                     "balance":  1.00,
+                     "publicPrice":  273.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57021"
+                 },
+                 {
                      "productId":  56702,
                      "nameAr":  "كابكسي بلسم  250 مل",
                      "company":  "ايفا",
@@ -351,16 +371,6 @@
                      "orderQty":  1.00,
                      "groupRank":  2,
                      "code":  "49959"
-                 },
-                 {
-                     "productId":  27215,
-                     "nameAr":  "سبيكتون 100مجم  20قرص",
-                     "company":  "القاهرة",
-                     "balance":  0.50,
-                     "publicPrice":  90.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  2,
-                     "code":  "27215"
                  },
                  {
                      "productId":  56212,
@@ -521,16 +531,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "56693"
-                 },
-                 {
-                     "productId":  57475,
-                     "nameAr":  "ثيوتاسيد ليبوزومال 30 كبسول",
-                     "company":  "ايفا فارما",
-                     "balance":  0.00,
-                     "publicPrice":  295.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "57475"
                  },
                  {
                      "productId":  56759,
@@ -731,6 +731,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "56653"
+                 },
+                 {
+                     "productId":  27215,
+                     "nameAr":  "سبيكتون 100مجم  20قرص",
+                     "company":  "القاهرة",
+                     "balance":  0.50,
+                     "publicPrice":  90.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  3,
+                     "code":  "27215"
                  },
                  {
                      "productId":  57540,
