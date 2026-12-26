@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-26T12:02:40.6135352+02:00",
+    "generatedAt":  "2026-12-26T14:02:38.8426872+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -271,6 +271,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "285"
+                 },
+                 {
+                     "productId":  53933,
+                     "nameAr":  "فيتال هير شامبو 200مل",
+                     "company":  "أتومان",
+                     "balance":  0.00,
+                     "publicPrice":  150.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "53933"
                  },
                  {
                      "productId":  26470,
@@ -581,16 +591,6 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "55460"
-                 },
-                 {
-                     "productId":  56702,
-                     "nameAr":  "كابكسي بلسم  250 مل",
-                     "company":  "ايفا",
-                     "balance":  1.00,
-                     "publicPrice":  350.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "56702"
                  },
                  {
                      "productId":  49577,
@@ -1041,16 +1041,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "47949"
-                 },
-                 {
-                     "productId":  27581,
-                     "nameAr":  "فلدين حقن عضل 20مجم6امبول",
-                     "company":  "فايزر",
-                     "balance":  0.83,
-                     "publicPrice":  90.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "27581"
                  },
                  {
                      "productId":  49145,
