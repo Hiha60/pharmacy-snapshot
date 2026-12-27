@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-26T22:02:38.1851714+02:00",
+    "generatedAt":  "2026-12-27T12:03:13.9902124+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -63,6 +63,16 @@
                      "code":  "56367"
                  },
                  {
+                     "productId":  47983,
+                     "nameAr":  "بروتوفكس 40مجم امبول 20%",
+                     "company":  "مركز تنشيط",
+                     "balance":  0.00,
+                     "publicPrice":  66.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47983"
+                 },
+                 {
                      "productId":  57514,
                      "nameAr":  "جنجوليفا 120 مل شراب ",
                      "company":  "غير معرفة",
@@ -71,6 +81,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57514"
+                 },
+                 {
+                     "productId":  44857,
+                     "nameAr":  "جينيرا 21 قرص",
+                     "company":  "باير",
+                     "balance":  0.00,
+                     "publicPrice":  124.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "44857"
                  },
                  {
                      "productId":  27753,
@@ -143,6 +163,16 @@
                      "code":  "53933"
                  },
                  {
+                     "productId":  57490,
+                     "nameAr":  "فيوتابان  40 مج فيال",
+                     "company":  "تاكيدا استيراد",
+                     "balance":  0.00,
+                     "publicPrice":  66.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57490"
+                 },
+                 {
                      "productId":  50571,
                      "nameAr":  "لينكس كريم للقدمين",
                      "company":  "هيلث ويل",
@@ -163,14 +193,24 @@
                      "code":  "21441"
                  },
                  {
-                     "productId":  52972,
-                     "nameAr":  "بامبرز 1 حديث الولاده جامبو 60 قطعه",
-                     "company":  "كيما فارم",
-                     "balance":  0.33,
-                     "publicPrice":  390.0000,
+                     "productId":  57353,
+                     "nameAr":  "دانست8مجم/4مل 6 امبولة",
+                     "company":  "ادويا",
+                     "balance":  0.17,
+                     "publicPrice":  318.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "52972"
+                     "code":  "57353"
+                 },
+                 {
+                     "productId":  30786,
+                     "nameAr":  "افيل امبول 6  امبولة 2 ملل",
+                     "company":  "افينتيس فارما",
+                     "balance":  0.33,
+                     "publicPrice":  69.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "30786"
                  },
                  {
                      "productId":  16854,
@@ -193,16 +233,6 @@
                      "code":  "55381"
                  },
                  {
-                     "productId":  57353,
-                     "nameAr":  "دانست8مجم/4مل 6 امبولة",
-                     "company":  "ادويا",
-                     "balance":  0.67,
-                     "publicPrice":  318.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57353"
-                 },
-                 {
                      "productId":  55998,
                      "nameAr":  "سيتال 1000جم 15اقراص",
                      "company":  "ايبيكو",
@@ -221,26 +251,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55070"
-                 },
-                 {
-                     "productId":  30786,
-                     "nameAr":  "افيل امبول 6  امبولة 2 ملل",
-                     "company":  "افينتيس فارما",
-                     "balance":  0.83,
-                     "publicPrice":  69.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "30786"
-                 },
-                 {
-                     "productId":  47983,
-                     "nameAr":  "بروتوفكس 40مجم امبول 20%",
-                     "company":  "مركز تنشيط",
-                     "balance":  1.00,
-                     "publicPrice":  66.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "47983"
                  },
                  {
                      "productId":  51821,
@@ -361,6 +371,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "52861"
+                 },
+                 {
+                     "productId":  52972,
+                     "nameAr":  "بامبرز 1 حديث الولاده جامبو 60 قطعه",
+                     "company":  "كيما فارم",
+                     "balance":  0.33,
+                     "publicPrice":  390.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "52972"
                  },
                  {
                      "productId":  54183,
