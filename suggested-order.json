@@ -1,16 +1,16 @@
 {
-    "generatedAt":  "2026-12-27T18:03:29.7013695+02:00",
+    "generatedAt":  "2026-12-27T20:03:31.2975594+02:00",
     "branch":  "all",
     "rows":  [
                  {
-                     "productId":  49473,
-                     "nameAr":  "ابيكافيت 10 جم 3  امبول",
-                     "company":  "العامرية",
+                     "productId":  51821,
+                     "nameAr":  "ادويفلام 50مجم ايملجيل",
+                     "company":  "ادويا",
                      "balance":  0.00,
-                     "publicPrice":  null,
+                     "publicPrice":  55.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "49473"
+                     "code":  "51821"
                  },
                  {
                      "productId":  47950,
@@ -43,16 +43,6 @@
                      "code":  "47983"
                  },
                  {
-                     "productId":  57514,
-                     "nameAr":  "جنجوليفا 120 مل شراب ",
-                     "company":  "غير معرفة",
-                     "balance":  0.00,
-                     "publicPrice":  89.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57514"
-                 },
-                 {
                      "productId":  44857,
                      "nameAr":  "جينيرا 21 قرص",
                      "company":  "باير",
@@ -81,6 +71,46 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "49406"
+                 },
+                 {
+                     "productId":  56449,
+                     "nameAr":  "سيدرال فوليك 20 كيس",
+                     "company":  "سيد",
+                     "balance":  0.00,
+                     "publicPrice":  300.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56449"
+                 },
+                 {
+                     "productId":  55430,
+                     "nameAr":  "فلاكورت 30 مجم 20 قرص",
+                     "company":  "سيديكو",
+                     "balance":  0.00,
+                     "publicPrice":  164.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55430"
+                 },
+                 {
+                     "productId":  57309,
+                     "nameAr":  "فوميترينات 20/20  30 قرص مغلف",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  98.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57309"
+                 },
+                 {
+                     "productId":  53933,
+                     "nameAr":  "فيتال هير شامبو 200مل",
+                     "company":  "أتومان",
+                     "balance":  0.00,
+                     "publicPrice":  150.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "53933"
                  },
                  {
                      "productId":  57490,
@@ -123,6 +153,16 @@
                      "code":  "53703"
                  },
                  {
+                     "productId":  10465,
+                     "nameAr":  "نيزابكس شامبو 80مل",
+                     "company":  "مالتىايبكس",
+                     "balance":  0.00,
+                     "publicPrice":  68.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "10465"
+                 },
+                 {
                      "productId":  30786,
                      "nameAr":  "افيل امبول 6  امبولة 2 ملل",
                      "company":  "افينتيس فارما",
@@ -141,6 +181,26 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55001"
+                 },
+                 {
+                     "productId":  47949,
+                     "nameAr":  "برونتوجيست400مجم  30 لبوسة",
+                     "company":  "ماركيرل",
+                     "balance":  0.50,
+                     "publicPrice":  372.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47949"
+                 },
+                 {
+                     "productId":  48930,
+                     "nameAr":  "موفلوكس 400مجم  10اقراص",
+                     "company":  "المستقبل",
+                     "balance":  0.50,
+                     "publicPrice":  184.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "48930"
                  },
                  {
                      "productId":  55070,
@@ -163,34 +223,14 @@
                      "code":  "2041"
                  },
                  {
-                     "productId":  51821,
-                     "nameAr":  "ادويفلام 50مجم ايملجيل",
-                     "company":  "ادويا",
+                     "productId":  49473,
+                     "nameAr":  "ابيكافيت 10 جم 3  امبول",
+                     "company":  "العامرية",
                      "balance":  0.00,
-                     "publicPrice":  55.0000,
+                     "publicPrice":  null,
                      "orderQty":  1.00,
                      "groupRank":  1,
-                     "code":  "51821"
-                 },
-                 {
-                     "productId":  56379,
-                     "nameAr":  "باتادولين 5 مل قطرة عين",
-                     "company":  "نوفارتس",
-                     "balance":  0.00,
-                     "publicPrice":  26.5000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "56379"
-                 },
-                 {
-                     "productId":  47954,
-                     "nameAr":  "بامبرز 4  كبير جامبو 58 قطعة",
-                     "company":  "كيما فارم",
-                     "balance":  0.00,
-                     "publicPrice":  450.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "47954"
+                     "code":  "49473"
                  },
                  {
                      "productId":  30723,
@@ -201,6 +241,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "30723"
+                 },
+                 {
+                     "productId":  57514,
+                     "nameAr":  "جنجوليفا 120 مل شراب ",
+                     "company":  "غير معرفة",
+                     "balance":  0.00,
+                     "publicPrice":  89.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "57514"
                  },
                  {
                      "productId":  55162,
@@ -701,16 +751,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "56247"
-                 },
-                 {
-                     "productId":  47949,
-                     "nameAr":  "برونتوجيست400مجم  30 لبوسة",
-                     "company":  "ماركيرل",
-                     "balance":  0.83,
-                     "publicPrice":  372.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "47949"
                  },
                  {
                      "productId":  49145,
