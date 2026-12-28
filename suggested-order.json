@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-28T16:02:48.8325289+02:00",
+    "generatedAt":  "2026-12-28T18:02:58.6725724+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -31,6 +31,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57550"
+                 },
+                 {
+                     "productId":  53980,
+                     "nameAr":  "دولفين25 مجم اقماع 10 قمع",
+                     "company":  "دلتا فارم",
+                     "balance":  0.00,
+                     "publicPrice":  38.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "53980"
                  },
                  {
                      "productId":  46818,
@@ -311,16 +321,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "57211"
-                 },
-                 {
-                     "productId":  57363,
-                     "nameAr":  "شان يوريا 30% كريم 200 مل",
-                     "company":  "ماكرو  جروب",
-                     "balance":  0.00,
-                     "publicPrice":  320.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "57363"
                  },
                  {
                      "productId":  57558,
