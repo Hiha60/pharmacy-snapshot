@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-29T14:03:02.8611556+02:00",
+    "generatedAt":  "2026-12-29T16:03:47.2173404+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -353,6 +353,16 @@
                      "code":  "55070"
                  },
                  {
+                     "productId":  20202,
+                     "nameAr":  "جلوكوفاج 500 مجم 50 قرص",
+                     "company":  "مينافارم",
+                     "balance":  0.80,
+                     "publicPrice":  60.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "20202"
+                 },
+                 {
                      "productId":  35448,
                      "nameAr":  "اتروفنت 500 مجم 20 امبولة 2 مل",
                      "company":  "بورنجر انجلهايم",
@@ -371,6 +381,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "842"
+                 },
+                 {
+                     "productId":  49939,
+                     "nameAr":  "سويتال 100  جم 50 كيس  2 جم",
+                     "company":  "هيجنت",
+                     "balance":  1.00,
+                     "publicPrice":  95.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49939"
                  },
                  {
                      "productId":  50016,
