@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-29T12:00:30.7477997+02:00",
+    "generatedAt":  "2026-12-29T14:03:02.8611556+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -21,6 +21,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55716"
+                 },
+                 {
+                     "productId":  19462,
+                     "nameAr":  "اوكسيمت 15 ملل 0.25 % نقط اطفال",
+                     "company":  "الفرعونية",
+                     "balance":  0.00,
+                     "publicPrice":  15.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "19462"
                  },
                  {
                      "productId":  28888,
@@ -123,16 +133,6 @@
                      "code":  "50305"
                  },
                  {
-                     "productId":  48840,
-                     "nameAr":  "سيفيكسيم 100مجم شراب 60 ملى",
-                     "company":  "فاركو 1",
-                     "balance":  0.00,
-                     "publicPrice":  63.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "48840"
-                 },
-                 {
                      "productId":  26470,
                      "nameAr":  "فينتال مركب كومبوزيتم بخاخ",
                      "company":  "العربيه",
@@ -151,6 +151,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "57490"
+                 },
+                 {
+                     "productId":  56502,
+                     "nameAr":  "كوليروز بلاس 10/40مجم 28 أقراص",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  400.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56502"
                  },
                  {
                      "productId":  29319,
@@ -353,6 +363,16 @@
                      "code":  "35448"
                  },
                  {
+                     "productId":  842,
+                     "nameAr":  "تانتم وردى بودرة 10 جم 5 كيس",
+                     "company":  "ايبيكو",
+                     "balance":  1.00,
+                     "publicPrice":  19.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "842"
+                 },
+                 {
                      "productId":  50016,
                      "nameAr":  "يونيبريدول 100مل شراب",
                      "company":  "يونى فارم",
@@ -361,16 +381,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "50016"
-                 },
-                 {
-                     "productId":  842,
-                     "nameAr":  "تانتم وردى بودرة 10 جم 5 كيس",
-                     "company":  "ايبيكو",
-                     "balance":  3.00,
-                     "publicPrice":  19.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "842"
                  },
                  {
                      "productId":  51821,
@@ -393,6 +403,16 @@
                      "code":  "48138"
                  },
                  {
+                     "productId":  48840,
+                     "nameAr":  "سيفيكسيم 100مجم شراب 60 ملى",
+                     "company":  "فاركو 1",
+                     "balance":  0.00,
+                     "publicPrice":  63.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "48840"
+                 },
+                 {
                      "productId":  55322,
                      "nameAr":  "ابيكوبريد 20 مجم 20 قرص قابل للذوبان",
                      "company":  "افينتيس فارما",
@@ -411,16 +431,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "56958"
-                 },
-                 {
-                     "productId":  19462,
-                     "nameAr":  "اوكسيمت 15 ملل 0.25 % نقط اطفال",
-                     "company":  "الفرعونية",
-                     "balance":  0.00,
-                     "publicPrice":  15.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "19462"
                  },
                  {
                      "productId":  26524,
@@ -461,16 +471,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "5914"
-                 },
-                 {
-                     "productId":  56239,
-                     "nameAr":  "بيوبركس 2.5 مج 30 قرص",
-                     "company":  "غير معرفة",
-                     "balance":  0.00,
-                     "publicPrice":  90.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "56239"
                  },
                  {
                      "productId":  48914,
