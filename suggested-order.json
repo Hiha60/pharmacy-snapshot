@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-29T20:00:24.3906389+02:00",
+    "generatedAt":  "2026-12-29T22:00:25.5444622+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -13,16 +13,6 @@
                      "code":  "55155"
                  },
                  {
-                     "productId":  55716,
-                     "nameAr":  "ازجوفلوكس  400 مجم 10قرص",
-                     "company":  "بايوميد",
-                     "balance":  0.00,
-                     "publicPrice":  133.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55716"
-                 },
-                 {
                      "productId":  40067,
                      "nameAr":  "اوبليكس-ن 125  مل شراب",
                      "company":  "العامرية",
@@ -31,6 +21,16 @@
                      "orderQty":  2.00,
                      "groupRank":  0,
                      "code":  "40067"
+                 },
+                 {
+                     "productId":  48387,
+                     "nameAr":  "اوجمنتين اى اس 600مج شراب",
+                     "company":  "مهن طبية",
+                     "balance":  0.00,
+                     "publicPrice":  169.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "48387"
                  },
                  {
                      "productId":  19462,
@@ -113,6 +113,16 @@
                      "code":  "48292"
                  },
                  {
+                     "productId":  35100,
+                     "nameAr":  "توسيفان - ن125ملل شراب",
+                     "company":  "مصر",
+                     "balance":  0.00,
+                     "publicPrice":  34.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "35100"
+                 },
+                 {
                      "productId":  53980,
                      "nameAr":  "دولفين25 مجم اقماع 10 قمع",
                      "company":  "دلتا فارم",
@@ -141,16 +151,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "46818"
-                 },
-                 {
-                     "productId":  55715,
-                     "nameAr":  "سالمتوكورت  250/50   كبسول ",
-                     "company":  "سيبلا",
-                     "balance":  0.00,
-                     "publicPrice":  null,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55715"
                  },
                  {
                      "productId":  53013,
@@ -403,6 +403,16 @@
                      "code":  "47830"
                  },
                  {
+                     "productId":  1335,
+                     "nameAr":  "كولوسبازمين فورت 20 اقراص",
+                     "company":  "ايبيكو",
+                     "balance":  0.50,
+                     "publicPrice":  51.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "1335"
+                 },
+                 {
                      "productId":  13256,
                      "nameAr":  "كولشيسين 0.5 جم 100 ق",
                      "company":  "النصر",
@@ -411,6 +421,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "13256"
+                 },
+                 {
+                     "productId":  35448,
+                     "nameAr":  "اتروفنت 500 مجم 20 امبولة 2 مل",
+                     "company":  "بورنجر انجلهايم",
+                     "balance":  0.65,
+                     "publicPrice":  286.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "35448"
                  },
                  {
                      "productId":  25912,
@@ -463,16 +483,6 @@
                      "code":  "54840"
                  },
                  {
-                     "productId":  35448,
-                     "nameAr":  "اتروفنت 500 مجم 20 امبولة 2 مل",
-                     "company":  "بورنجر انجلهايم",
-                     "balance":  0.95,
-                     "publicPrice":  286.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "35448"
-                 },
-                 {
                      "productId":  842,
                      "nameAr":  "تانتم وردى بودرة 10 جم 5 كيس",
                      "company":  "ايبيكو",
@@ -483,14 +493,14 @@
                      "code":  "842"
                  },
                  {
-                     "productId":  50016,
-                     "nameAr":  "يونيبريدول 100مل شراب",
-                     "company":  "يونى فارم",
+                     "productId":  46632,
+                     "nameAr":  "كف كت شراب 100 مل",
+                     "company":  "هاى فارم",
                      "balance":  1.00,
-                     "publicPrice":  34.0000,
+                     "publicPrice":  17.5000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "50016"
+                     "code":  "46632"
                  },
                  {
                      "productId":  56577,
@@ -503,14 +513,24 @@
                      "code":  "56577"
                  },
                  {
-                     "productId":  48138,
-                     "nameAr":  "بامبرز 2 مينى جامبو 60 قطعه",
-                     "company":  "كيما فارم",
+                     "productId":  55716,
+                     "nameAr":  "ازجوفلوكس  400 مجم 10قرص",
+                     "company":  "بايوميد",
                      "balance":  0.00,
-                     "publicPrice":  380.0000,
+                     "publicPrice":  133.0000,
                      "orderQty":  1.00,
                      "groupRank":  1,
-                     "code":  "48138"
+                     "code":  "55716"
+                 },
+                 {
+                     "productId":  55715,
+                     "nameAr":  "سالمتوكورت  250/50   كبسول ",
+                     "company":  "سيبلا",
+                     "balance":  0.00,
+                     "publicPrice":  null,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "55715"
                  },
                  {
                      "productId":  48840,
@@ -531,6 +551,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "57471"
+                 },
+                 {
+                     "productId":  50016,
+                     "nameAr":  "يونيبريدول 100مل شراب",
+                     "company":  "يونى فارم",
+                     "balance":  1.00,
+                     "publicPrice":  34.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "50016"
                  },
                  {
                      "productId":  55322,
