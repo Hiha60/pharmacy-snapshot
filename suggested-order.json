@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-30T12:00:31.7298952+02:00",
+    "generatedAt":  "2026-12-30T14:02:49.5299839+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -21,16 +21,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "48387"
-                 },
-                 {
-                     "productId":  19462,
-                     "nameAr":  "اوكسيمت 15 ملل 0.25 % نقط اطفال",
-                     "company":  "الفرعونية",
-                     "balance":  0.00,
-                     "publicPrice":  15.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "19462"
                  },
                  {
                      "productId":  55775,
@@ -133,16 +123,6 @@
                      "code":  "1335"
                  },
                  {
-                     "productId":  56502,
-                     "nameAr":  "كوليروز بلاس 10/40مجم 28 أقراص",
-                     "company":  "ماركيرل",
-                     "balance":  0.00,
-                     "publicPrice":  400.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "56502"
-                 },
-                 {
                      "productId":  57562,
                      "nameAr":  "لانوفادي 30ملل نقط",
                      "company":  "مهن طبية",
@@ -153,6 +133,16 @@
                      "code":  "57562"
                  },
                  {
+                     "productId":  15057,
+                     "nameAr":  "نان لبن1  اطفال 450 جم بودر",
+                     "company":  "نستلة",
+                     "balance":  0.00,
+                     "publicPrice":  300.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "15057"
+                 },
+                 {
                      "productId":  53465,
                      "nameAr":  "ايراستابكس تريو  20.5.12.5 مجم 30 قرص مغلف",
                      "company":  "مالتىايبكس",
@@ -161,6 +151,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "53465"
+                 },
+                 {
+                     "productId":  54218,
+                     "nameAr":  "بروكاسوفت 2 مجم 14 قرص",
+                     "company":  "ماركيرل",
+                     "balance":  0.50,
+                     "publicPrice":  118.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "54218"
                  },
                  {
                      "productId":  49208,
@@ -181,6 +181,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "35448"
+                 },
+                 {
+                     "productId":  3096,
+                     "nameAr":  "انتودين 40 جم 30 اقراص",
+                     "company":  "امون",
+                     "balance":  0.67,
+                     "publicPrice":  93.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "3096"
                  },
                  {
                      "productId":  54840,
@@ -211,26 +221,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "20202"
-                 },
-                 {
-                     "productId":  842,
-                     "nameAr":  "تانتم وردى بودرة 10 جم 5 كيس",
-                     "company":  "ايبيكو",
-                     "balance":  1.00,
-                     "publicPrice":  19.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "842"
-                 },
-                 {
-                     "productId":  54218,
-                     "nameAr":  "بروكاسوفت 2 مجم 14 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  1.50,
-                     "publicPrice":  118.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "54218"
                  },
                  {
                      "productId":  28921,
@@ -271,6 +261,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "55716"
+                 },
+                 {
+                     "productId":  19462,
+                     "nameAr":  "اوكسيمت 15 ملل 0.25 % نقط اطفال",
+                     "company":  "الفرعونية",
+                     "balance":  0.00,
+                     "publicPrice":  15.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "19462"
                  },
                  {
                      "productId":  28888,
@@ -373,16 +373,6 @@
                      "code":  "50305"
                  },
                  {
-                     "productId":  48840,
-                     "nameAr":  "سيفيكسيم 100مجم شراب 60 ملى",
-                     "company":  "فاركو 1",
-                     "balance":  0.00,
-                     "publicPrice":  63.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "48840"
-                 },
-                 {
                      "productId":  26470,
                      "nameAr":  "فينتال مركب كومبوزيتم بخاخ",
                      "company":  "العربيه",
@@ -401,6 +391,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "57490"
+                 },
+                 {
+                     "productId":  56502,
+                     "nameAr":  "كوليروز بلاس 10/40مجم 28 أقراص",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  400.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "56502"
                  },
                  {
                      "productId":  29319,
@@ -583,6 +583,16 @@
                      "code":  "55070"
                  },
                  {
+                     "productId":  842,
+                     "nameAr":  "تانتم وردى بودرة 10 جم 5 كيس",
+                     "company":  "ايبيكو",
+                     "balance":  1.00,
+                     "publicPrice":  19.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "842"
+                 },
+                 {
                      "productId":  50016,
                      "nameAr":  "يونيبريدول 100مل شراب",
                      "company":  "يونى فارم",
@@ -753,14 +763,14 @@
                      "code":  "57557"
                  },
                  {
-                     "productId":  55733,
-                     "nameAr":  "محلول ملح الفتح 0.9% 500 مل ",
-                     "company":  "النصر",
+                     "productId":  56520,
+                     "nameAr":  "نان 1لبن اوبتى برو 400جم",
+                     "company":  "نستلة",
                      "balance":  0.00,
-                     "publicPrice":  32.0000,
+                     "publicPrice":  405.0000,
                      "orderQty":  1.00,
                      "groupRank":  3,
-                     "code":  "55733"
+                     "code":  "56520"
                  },
                  {
                      "productId":  57445,
@@ -841,16 +851,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "55814"
-                 },
-                 {
-                     "productId":  48937,
-                     "nameAr":  "ادولور 10 مجم 20 قرص",
-                     "company":  "فاركو 1",
-                     "balance":  0.50,
-                     "publicPrice":  40.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "48937"
                  },
                  {
                      "productId":  57522,
