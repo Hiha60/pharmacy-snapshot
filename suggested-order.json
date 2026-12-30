@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-30T20:00:31.2339469+02:00",
+    "generatedAt":  "2026-12-30T22:03:16.9064450+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -31,6 +31,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55385"
+                 },
+                 {
+                     "productId":  57474,
+                     "nameAr":  "زكاردوفال 5مج160مج 30 قرص",
+                     "company":  "يوتوبيا",
+                     "balance":  0.00,
+                     "publicPrice":  159.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57474"
                  },
                  {
                      "productId":  46632,
@@ -103,6 +113,16 @@
                      "code":  "3096"
                  },
                  {
+                     "productId":  55758,
+                     "nameAr":  "دافلون 1000مجم 30 قرص",
+                     "company":  "سيرفيير",
+                     "balance":  0.67,
+                     "publicPrice":  354.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55758"
+                 },
+                 {
                      "productId":  28921,
                      "nameAr":  "سيفاكزون  1جم عضل1فيال",
                      "company":  "فارما",
@@ -121,16 +141,6 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "55155"
-                 },
-                 {
-                     "productId":  55716,
-                     "nameAr":  "ازجوفلوكس  400 مجم 10قرص",
-                     "company":  "بايوميد",
-                     "balance":  0.00,
-                     "publicPrice":  133.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "55716"
                  },
                  {
                      "productId":  28888,
@@ -211,16 +221,6 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "46818"
-                 },
-                 {
-                     "productId":  55715,
-                     "nameAr":  "سالمتوكورت  250/50   كبسول ",
-                     "company":  "سيبلا",
-                     "balance":  0.00,
-                     "publicPrice":  null,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "55715"
                  },
                  {
                      "productId":  49939,
@@ -443,16 +443,6 @@
                      "code":  "842"
                  },
                  {
-                     "productId":  50016,
-                     "nameAr":  "يونيبريدول 100مل شراب",
-                     "company":  "يونى فارم",
-                     "balance":  1.00,
-                     "publicPrice":  34.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "50016"
-                 },
-                 {
                      "productId":  56577,
                      "nameAr":  "كوكو شرائح شمعية 10 شرائح",
                      "company":  "2 جلاكسو",
@@ -531,16 +521,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "49288"
-                 },
-                 {
-                     "productId":  5914,
-                     "nameAr":  "بيسلفون شراب 115ملي",
-                     "company":  "بورنجر انجلهايم",
-                     "balance":  0.00,
-                     "publicPrice":  35.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "5914"
                  },
                  {
                      "productId":  57264,
