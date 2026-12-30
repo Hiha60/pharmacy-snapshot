@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-30T14:02:49.5299839+02:00",
+    "generatedAt":  "2026-12-30T16:03:22.1549808+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -211,16 +211,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "51238"
-                 },
-                 {
-                     "productId":  20202,
-                     "nameAr":  "جلوكوفاج 500 مجم 50 قرص",
-                     "company":  "مينافارم",
-                     "balance":  0.80,
-                     "publicPrice":  60.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "20202"
                  },
                  {
                      "productId":  28921,
@@ -583,6 +573,16 @@
                      "code":  "55070"
                  },
                  {
+                     "productId":  20202,
+                     "nameAr":  "جلوكوفاج 500 مجم 50 قرص",
+                     "company":  "مينافارم",
+                     "balance":  0.80,
+                     "publicPrice":  60.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "20202"
+                 },
+                 {
                      "productId":  842,
                      "nameAr":  "تانتم وردى بودرة 10 جم 5 كيس",
                      "company":  "ايبيكو",
@@ -921,16 +921,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "55920"
-                 },
-                 {
-                     "productId":  56089,
-                     "nameAr":  "امينورينوكير 100 قرص",
-                     "company":  "اي جي بي اي",
-                     "balance":  0.70,
-                     "publicPrice":  900.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "56089"
                  },
                  {
                      "productId":  51628,
