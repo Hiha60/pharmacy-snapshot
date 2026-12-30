@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-30T18:03:10.4325056+02:00",
+    "generatedAt":  "2026-12-30T20:00:31.2339469+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -21,6 +21,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "51627"
+                 },
+                 {
+                     "productId":  55385,
+                     "nameAr":  "تادانيرفى 20 مجم 4 فيلم",
+                     "company":  "ليللى",
+                     "balance":  0.00,
+                     "publicPrice":  126.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55385"
                  },
                  {
                      "productId":  46632,
@@ -53,20 +63,10 @@
                      "code":  "15057"
                  },
                  {
-                     "productId":  54218,
-                     "nameAr":  "بروكاسوفت 2 مجم 14 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  0.50,
-                     "publicPrice":  118.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "54218"
-                 },
-                 {
                      "productId":  35448,
                      "nameAr":  "اتروفنت 500 مجم 20 امبولة 2 مل",
                      "company":  "بورنجر انجلهايم",
-                     "balance":  0.65,
+                     "balance":  0.45,
                      "publicPrice":  286.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
@@ -76,11 +76,21 @@
                      "productId":  51628,
                      "nameAr":  "بليموكورت 0.25مجم  مل 20 فيال",
                      "company":  "استرا زينيكا",
-                     "balance":  0.65,
+                     "balance":  0.45,
                      "publicPrice":  581.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "51628"
+                 },
+                 {
+                     "productId":  54218,
+                     "nameAr":  "بروكاسوفت 2 مجم 14 قرص",
+                     "company":  "ماركيرل",
+                     "balance":  0.50,
+                     "publicPrice":  118.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "54218"
                  },
                  {
                      "productId":  3096,
@@ -101,16 +111,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "28921"
-                 },
-                 {
-                     "productId":  53013,
-                     "nameAr":  "سولباسيف 1500 مجم فيال",
-                     "company":  "ادفو كيور",
-                     "balance":  3.00,
-                     "publicPrice":  123.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "53013"
                  },
                  {
                      "productId":  55155,
@@ -181,16 +181,6 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "57550"
-                 },
-                 {
-                     "productId":  55385,
-                     "nameAr":  "تادانيرفى 20 مجم 4 فيلم",
-                     "company":  "ليللى",
-                     "balance":  0.00,
-                     "publicPrice":  126.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "55385"
                  },
                  {
                      "productId":  53980,
@@ -301,16 +291,6 @@
                      "orderQty":  3.00,
                      "groupRank":  1,
                      "code":  "52843"
-                 },
-                 {
-                     "productId":  57471,
-                     "nameAr":  "مايفى بونز 60 قطعة ",
-                     "company":  "نرهادو",
-                     "balance":  0.00,
-                     "publicPrice":  460.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "57471"
                  },
                  {
                      "productId":  55182,
@@ -481,6 +461,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "56577"
+                 },
+                 {
+                     "productId":  53013,
+                     "nameAr":  "سولباسيف 1500 مجم فيال",
+                     "company":  "ادفو كيور",
+                     "balance":  3.00,
+                     "publicPrice":  123.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "53013"
                  },
                  {
                      "productId":  55322,
@@ -771,16 +761,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "56240"
-                 },
-                 {
-                     "productId":  55798,
-                     "nameAr":  "ميتفيلدازون50/1000 30 قرص",
-                     "company":  "نوفارتس C H",
-                     "balance":  0.67,
-                     "publicPrice":  150.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "55798"
                  },
                  {
                      "productId":  55920,
