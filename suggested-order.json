@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-31T20:00:28.7576112+02:00",
+    "generatedAt":  "2026-12-31T22:00:32.2883897+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -223,6 +223,16 @@
                      "code":  "55872"
                  },
                  {
+                     "productId":  21405,
+                     "nameAr":  "فيروجلوبين 30 ك",
+                     "company":  "فيتابيوتيك",
+                     "balance":  0.50,
+                     "publicPrice":  210.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "21405"
+                 },
+                 {
                      "productId":  18944,
                      "nameAr":  "كلاسيد 500 مجم 14 اقراص",
                      "company":  "ابوت محلى",
@@ -233,14 +243,14 @@
                      "code":  "18944"
                  },
                  {
-                     "productId":  55758,
-                     "nameAr":  "دافلون 1000مجم 30 قرص",
-                     "company":  "سيرفيير",
-                     "balance":  0.67,
-                     "publicPrice":  354.0000,
+                     "productId":  48362,
+                     "nameAr":  "ميجاموكس 625مجم  14 اقراص",
+                     "company":  "الحكمة",
+                     "balance":  0.50,
+                     "publicPrice":  143.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "55758"
+                     "code":  "48362"
                  },
                  {
                      "productId":  21954,
@@ -261,6 +271,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "48034"
+                 },
+                 {
+                     "productId":  54840,
+                     "nameAr":  "فوربيودس استنشاق 60  كبسولة جديد",
+                     "company":  "العامرية",
+                     "balance":  0.67,
+                     "publicPrice":  334.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "54840"
                  },
                  {
                      "productId":  49860,
@@ -323,6 +343,16 @@
                      "code":  "47731"
                  },
                  {
+                     "productId":  56725,
+                     "nameAr":  "بى اى ايه 600 مجم 20 قرص",
+                     "company":  "ايفا فارما",
+                     "balance":  1.50,
+                     "publicPrice":  210.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56725"
+                 },
+                 {
                      "productId":  55775,
                      "nameAr":  "ايموكسكلاف 642.9مجم 75 ملل شراب",
                      "company":  "ايبيكو",
@@ -383,6 +413,16 @@
                      "code":  "51628"
                  },
                  {
+                     "productId":  55758,
+                     "nameAr":  "دافلون 1000مجم 30 قرص",
+                     "company":  "سيرفيير",
+                     "balance":  0.67,
+                     "publicPrice":  354.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "55758"
+                 },
+                 {
                      "productId":  28921,
                      "nameAr":  "سيفاكزون  1جم عضل1فيال",
                      "company":  "فارما",
@@ -413,16 +453,6 @@
                      "code":  "56857"
                  },
                  {
-                     "productId":  54914,
-                     "nameAr":  "بى بم عادى صغير 2  58قطعة",
-                     "company":  "كيما فارم",
-                     "balance":  0.00,
-                     "publicPrice":  250.0000,
-                     "orderQty":  2.00,
-                     "groupRank":  2,
-                     "code":  "54914"
-                 },
-                 {
                      "productId":  49939,
                      "nameAr":  "سويتال 100  جم 50 كيس  2 جم",
                      "company":  "هيجنت",
@@ -451,16 +481,6 @@
                      "orderQty":  2.00,
                      "groupRank":  2,
                      "code":  "35124"
-                 },
-                 {
-                     "productId":  56332,
-                     "nameAr":  "يونيبريدول فورت 100مل شراب",
-                     "company":  "يونى فارم",
-                     "balance":  0.00,
-                     "publicPrice":  69.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  2,
-                     "code":  "56332"
                  },
                  {
                      "productId":  842,
@@ -551,6 +571,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "47983"
+                 },
+                 {
+                     "productId":  54914,
+                     "nameAr":  "بى بم عادى صغير 2  58قطعة",
+                     "company":  "كيما فارم",
+                     "balance":  0.00,
+                     "publicPrice":  250.0000,
+                     "orderQty":  2.00,
+                     "groupRank":  3,
+                     "code":  "54914"
                  },
                  {
                      "productId":  57550,
@@ -751,6 +781,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "56843"
+                 },
+                 {
+                     "productId":  56332,
+                     "nameAr":  "يونيبريدول فورت 100مل شراب",
+                     "company":  "يونى فارم",
+                     "balance":  0.00,
+                     "publicPrice":  69.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  3,
+                     "code":  "56332"
                  },
                  {
                      "productId":  52861,
@@ -981,6 +1021,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "49577"
+                 },
+                 {
+                     "productId":  49072,
+                     "nameAr":  "إبيسيفين 1 جم 1 ملل امبول عضل",
+                     "company":  "ايبيكو",
+                     "balance":  4.00,
+                     "publicPrice":  60.0000,
+                     "orderQty":  2.00,
+                     "groupRank":  3,
+                     "code":  "49072"
                  }
              ]
 }
