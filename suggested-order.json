@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-31T14:03:16.9096585+02:00",
+    "generatedAt":  "2026-12-31T16:00:21.3812907+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -233,6 +233,26 @@
                      "code":  "51628"
                  },
                  {
+                     "productId":  50218,
+                     "nameAr":  "تلفاست 180 مجم   20 اقراص",
+                     "company":  "افينتيس فارما",
+                     "balance":  0.50,
+                     "publicPrice":  160.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "50218"
+                 },
+                 {
+                     "productId":  55872,
+                     "nameAr":  "فلوبرازول 40 مجم 14 كبسولة",
+                     "company":  "ايه يو جى",
+                     "balance":  0.50,
+                     "publicPrice":  118.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "55872"
+                 },
+                 {
                      "productId":  18944,
                      "nameAr":  "كلاسيد 500 مجم 14 اقراص",
                      "company":  "ابوت محلى",
@@ -261,6 +281,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55758"
+                 },
+                 {
+                     "productId":  49860,
+                     "nameAr":  "كلوفاتيل 30 قرص",
+                     "company":  "ماش",
+                     "balance":  0.67,
+                     "publicPrice":  63.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49860"
                  },
                  {
                      "productId":  29276,
@@ -373,16 +403,6 @@
                      "code":  "3096"
                  },
                  {
-                     "productId":  20202,
-                     "nameAr":  "جلوكوفاج 500 مجم 50 قرص",
-                     "company":  "مينافارم",
-                     "balance":  0.80,
-                     "publicPrice":  60.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "20202"
-                 },
-                 {
                      "productId":  28921,
                      "nameAr":  "سيفاكزون  1جم عضل1فيال",
                      "company":  "فارما",
@@ -451,16 +471,6 @@
                      "orderQty":  1.00,
                      "groupRank":  2,
                      "code":  "53980"
-                 },
-                 {
-                     "productId":  46818,
-                     "nameAr":  "ريفارست بلس غسول مطهر 250 مل",
-                     "company":  "ماكرو  جروب",
-                     "balance":  0.00,
-                     "publicPrice":  95.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  2,
-                     "code":  "46818"
                  },
                  {
                      "productId":  52844,
@@ -561,6 +571,16 @@
                      "orderQty":  1.00,
                      "groupRank":  2,
                      "code":  "13256"
+                 },
+                 {
+                     "productId":  20202,
+                     "nameAr":  "جلوكوفاج 500 مجم 50 قرص",
+                     "company":  "مينافارم",
+                     "balance":  0.80,
+                     "publicPrice":  60.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  2,
+                     "code":  "20202"
                  },
                  {
                      "productId":  842,
@@ -691,6 +711,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "47900"
+                 },
+                 {
+                     "productId":  46818,
+                     "nameAr":  "ريفارست بلس غسول مطهر 250 مل",
+                     "company":  "ماكرو  جروب",
+                     "balance":  0.00,
+                     "publicPrice":  95.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  3,
+                     "code":  "46818"
                  },
                  {
                      "productId":  50305,
