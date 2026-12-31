@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2026-12-31T12:00:37.8573944+02:00",
+    "generatedAt":  "2026-12-31T14:03:16.9096585+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -43,6 +43,16 @@
                      "code":  "51627"
                  },
                  {
+                     "productId":  23039,
+                     "nameAr":  "بنتازول 40 جم 14 اقراص",
+                     "company":  "سوفاليو",
+                     "balance":  0.00,
+                     "publicPrice":  104.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "23039"
+                 },
+                 {
                      "productId":  55385,
                      "nameAr":  "تادانيرفى 20 مجم 4 فيلم",
                      "company":  "ليللى",
@@ -53,6 +63,16 @@
                      "code":  "55385"
                  },
                  {
+                     "productId":  51548,
+                     "nameAr":  "تريتوالس 40 مجم 14 كبسول",
+                     "company":  "جلوبال",
+                     "balance":  0.00,
+                     "publicPrice":  54.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "51548"
+                 },
+                 {
                      "productId":  13355,
                      "nameAr":  "توبرادكس 5 مللى قطرة عين",
                      "company":  "نوفارتس",
@@ -61,6 +81,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "13355"
+                 },
+                 {
+                     "productId":  47823,
+                     "nameAr":  "جليمات فورت  30 قرص",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  66.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47823"
                  },
                  {
                      "productId":  54737,
@@ -153,16 +183,6 @@
                      "code":  "27249"
                  },
                  {
-                     "productId":  15057,
-                     "nameAr":  "نان لبن1  اطفال 450 جم بودر",
-                     "company":  "نستلة",
-                     "balance":  0.00,
-                     "publicPrice":  300.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "15057"
-                 },
-                 {
                      "productId":  54946,
                      "nameAr":  "نيفيا سوفت كريم 100مل",
                      "company":  "نيفيا",
@@ -171,6 +191,26 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "54946"
+                 },
+                 {
+                     "productId":  50458,
+                     "nameAr":  "هارفى صابون 80 جم",
+                     "company":  "روفاميد",
+                     "balance":  0.00,
+                     "publicPrice":  35.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "50458"
+                 },
+                 {
+                     "productId":  56240,
+                     "nameAr":  "امباكوزا بلس 25/5 مجم  30 قرص مغلف",
+                     "company":  "ايفا",
+                     "balance":  0.33,
+                     "publicPrice":  357.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56240"
                  },
                  {
                      "productId":  35448,
@@ -193,16 +233,6 @@
                      "code":  "51628"
                  },
                  {
-                     "productId":  54218,
-                     "nameAr":  "بروكاسوفت 2 مجم 14 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  0.50,
-                     "publicPrice":  118.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "54218"
-                 },
-                 {
                      "productId":  18944,
                      "nameAr":  "كلاسيد 500 مجم 14 اقراص",
                      "company":  "ابوت محلى",
@@ -223,16 +253,6 @@
                      "code":  "55491"
                  },
                  {
-                     "productId":  3096,
-                     "nameAr":  "انتودين 40 جم 30 اقراص",
-                     "company":  "امون",
-                     "balance":  0.67,
-                     "publicPrice":  93.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "3096"
-                 },
-                 {
                      "productId":  55758,
                      "nameAr":  "دافلون 1000مجم 30 قرص",
                      "company":  "سيرفيير",
@@ -241,6 +261,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55758"
+                 },
+                 {
+                     "productId":  29276,
+                     "nameAr":  "كولوفيرين د 135 مجم 40 مجم 30 قرص",
+                     "company":  "كيما فارم",
+                     "balance":  0.67,
+                     "publicPrice":  105.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "29276"
                  },
                  {
                      "productId":  50132,
@@ -303,6 +333,26 @@
                      "code":  "46632"
                  },
                  {
+                     "productId":  15057,
+                     "nameAr":  "نان لبن1  اطفال 450 جم بودر",
+                     "company":  "نستلة",
+                     "balance":  0.00,
+                     "publicPrice":  300.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "15057"
+                 },
+                 {
+                     "productId":  54218,
+                     "nameAr":  "بروكاسوفت 2 مجم 14 قرص",
+                     "company":  "ماركيرل",
+                     "balance":  0.50,
+                     "publicPrice":  118.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "54218"
+                 },
+                 {
                      "productId":  49208,
                      "nameAr":  "سينلرج 20 قرص",
                      "company":  "ايفا فارما",
@@ -313,6 +363,16 @@
                      "code":  "49208"
                  },
                  {
+                     "productId":  3096,
+                     "nameAr":  "انتودين 40 جم 30 اقراص",
+                     "company":  "امون",
+                     "balance":  0.67,
+                     "publicPrice":  93.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "3096"
+                 },
+                 {
                      "productId":  20202,
                      "nameAr":  "جلوكوفاج 500 مجم 50 قرص",
                      "company":  "مينافارم",
@@ -321,16 +381,6 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "20202"
-                 },
-                 {
-                     "productId":  842,
-                     "nameAr":  "تانتم وردى بودرة 10 جم 5 كيس",
-                     "company":  "ايبيكو",
-                     "balance":  1.00,
-                     "publicPrice":  19.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "842"
                  },
                  {
                      "productId":  28921,
@@ -411,16 +461,6 @@
                      "orderQty":  1.00,
                      "groupRank":  2,
                      "code":  "46818"
-                 },
-                 {
-                     "productId":  50305,
-                     "nameAr":  "سيفيكسيم 100مجم شراب 30 ملى",
-                     "company":  "فاركو 1",
-                     "balance":  0.00,
-                     "publicPrice":  43.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  2,
-                     "code":  "50305"
                  },
                  {
                      "productId":  52844,
@@ -523,14 +563,14 @@
                      "code":  "13256"
                  },
                  {
-                     "productId":  25912,
-                     "nameAr":  "فولتارين 75 مجم  3مل 3 امبول",
-                     "company":  "نوفارتس C H",
-                     "balance":  0.67,
-                     "publicPrice":  51.0000,
+                     "productId":  842,
+                     "nameAr":  "تانتم وردى بودرة 10 جم 5 كيس",
+                     "company":  "ايبيكو",
+                     "balance":  1.00,
+                     "publicPrice":  19.0000,
                      "orderQty":  1.00,
                      "groupRank":  2,
-                     "code":  "25912"
+                     "code":  "842"
                  },
                  {
                      "productId":  55322,
@@ -651,6 +691,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "47900"
+                 },
+                 {
+                     "productId":  50305,
+                     "nameAr":  "سيفيكسيم 100مجم شراب 30 ملى",
+                     "company":  "فاركو 1",
+                     "balance":  0.00,
+                     "publicPrice":  43.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  3,
+                     "code":  "50305"
                  },
                  {
                      "productId":  57558,
@@ -883,14 +933,14 @@
                      "code":  "57540"
                  },
                  {
-                     "productId":  56240,
-                     "nameAr":  "امباكوزا بلس 25/5 مجم  30 قرص مغلف",
-                     "company":  "ايفا",
+                     "productId":  25912,
+                     "nameAr":  "فولتارين 75 مجم  3مل 3 امبول",
+                     "company":  "نوفارتس C H",
                      "balance":  0.67,
-                     "publicPrice":  357.0000,
+                     "publicPrice":  51.0000,
                      "orderQty":  1.00,
                      "groupRank":  3,
-                     "code":  "56240"
+                     "code":  "25912"
                  },
                  {
                      "productId":  55070,
