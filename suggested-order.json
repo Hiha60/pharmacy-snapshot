@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2027-01-01T14:02:56.8791916+02:00",
+    "generatedAt":  "2027-01-01T16:03:08.3161337+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -11,16 +11,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55961"
-                 },
-                 {
-                     "productId":  49977,
-                     "nameAr":  "اتوريزا 10 /20مجم 21 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  0.00,
-                     "publicPrice":  141.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49977"
                  },
                  {
                      "productId":  56229,
@@ -61,6 +51,26 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "49836"
+                 },
+                 {
+                     "productId":  47823,
+                     "nameAr":  "جليمات فورت  30 قرص",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  66.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "47823"
+                 },
+                 {
+                     "productId":  56223,
+                     "nameAr":  "ديكلوبرو 50 جم 1% جيل",
+                     "company":  "ساندوز",
+                     "balance":  0.00,
+                     "publicPrice":  52.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56223"
                  },
                  {
                      "productId":  46883,
@@ -133,6 +143,16 @@
                      "code":  "53703"
                  },
                  {
+                     "productId":  57471,
+                     "nameAr":  "مايفى بونز 60 قطعة ",
+                     "company":  "نرهادو",
+                     "balance":  0.00,
+                     "publicPrice":  460.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "57471"
+                 },
+                 {
                      "productId":  47801,
                      "nameAr":  "هيرو بيبى 1 تركيبة حليب للرضع",
                      "company":  "هيرو",
@@ -141,16 +161,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "47801"
-                 },
-                 {
-                     "productId":  50218,
-                     "nameAr":  "تلفاست 180 مجم   20 اقراص",
-                     "company":  "افينتيس فارما",
-                     "balance":  0.50,
-                     "publicPrice":  160.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "50218"
                  },
                  {
                      "productId":  56648,
@@ -173,16 +183,6 @@
                      "code":  "55896"
                  },
                  {
-                     "productId":  55872,
-                     "nameAr":  "فلوبرازول 40 مجم 14 كبسولة",
-                     "company":  "ايه يو جى",
-                     "balance":  0.50,
-                     "publicPrice":  118.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55872"
-                 },
-                 {
                      "productId":  21405,
                      "nameAr":  "فيروجلوبين 30 ك",
                      "company":  "فيتابيوتيك",
@@ -201,6 +201,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "48362"
+                 },
+                 {
+                     "productId":  49145,
+                     "nameAr":  "نيوروجلوبنتين300 مجم 30 كبسولة",
+                     "company":  "جلوبال ناب",
+                     "balance":  0.50,
+                     "publicPrice":  111.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "49145"
                  },
                  {
                      "productId":  10466,
@@ -251,16 +261,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "54840"
-                 },
-                 {
-                     "productId":  49860,
-                     "nameAr":  "كلوفاتيل 30 قرص",
-                     "company":  "ماش",
-                     "balance":  0.67,
-                     "publicPrice":  63.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49860"
                  },
                  {
                      "productId":  55154,
@@ -323,6 +323,16 @@
                      "code":  "49861"
                  },
                  {
+                     "productId":  49977,
+                     "nameAr":  "اتوريزا 10 /20مجم 21 قرص",
+                     "company":  "ماركيرل",
+                     "balance":  0.00,
+                     "publicPrice":  141.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "49977"
+                 },
+                 {
                      "productId":  55667,
                      "nameAr":  "اوميز 40مجم 20 كبسولة",
                      "company":  "الفرعونية",
@@ -361,16 +371,6 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "51548"
-                 },
-                 {
-                     "productId":  47823,
-                     "nameAr":  "جليمات فورت  30 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  0.00,
-                     "publicPrice":  66.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "47823"
                  },
                  {
                      "productId":  54737,
@@ -493,6 +493,26 @@
                      "code":  "51628"
                  },
                  {
+                     "productId":  50218,
+                     "nameAr":  "تلفاست 180 مجم   20 اقراص",
+                     "company":  "افينتيس فارما",
+                     "balance":  0.50,
+                     "publicPrice":  160.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "50218"
+                 },
+                 {
+                     "productId":  55872,
+                     "nameAr":  "فلوبرازول 40 مجم 14 كبسولة",
+                     "company":  "ايه يو جى",
+                     "balance":  0.50,
+                     "publicPrice":  118.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "55872"
+                 },
+                 {
                      "productId":  18944,
                      "nameAr":  "كلاسيد 500 مجم 14 اقراص",
                      "company":  "ابوت محلى",
@@ -511,6 +531,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "55758"
+                 },
+                 {
+                     "productId":  49860,
+                     "nameAr":  "كلوفاتيل 30 قرص",
+                     "company":  "ماش",
+                     "balance":  0.67,
+                     "publicPrice":  63.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "49860"
                  },
                  {
                      "productId":  29276,
@@ -1091,16 +1121,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "55070"
-                 },
-                 {
-                     "productId":  49145,
-                     "nameAr":  "نيوروجلوبنتين300 مجم 30 كبسولة",
-                     "company":  "جلوبال ناب",
-                     "balance":  0.83,
-                     "publicPrice":  111.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "49145"
                  },
                  {
                      "productId":  55460,
