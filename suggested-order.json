@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2027-01-02T16:00:10.8504111+02:00",
+    "generatedAt":  "2027-01-02T18:00:13.8977724+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -61,6 +61,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "49326"
+                 },
+                 {
+                     "productId":  54760,
+                     "nameAr":  "ريجيماكس 30 كبسولة",
+                     "company":  "بنتا ف مصر",
+                     "balance":  0.00,
+                     "publicPrice":  240.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "54760"
                  },
                  {
                      "productId":  49846,
@@ -203,6 +213,16 @@
                      "code":  "56278"
                  },
                  {
+                     "productId":  56089,
+                     "nameAr":  "امينورينوكير 100 قرص",
+                     "company":  "اي جي بي اي",
+                     "balance":  0.70,
+                     "publicPrice":  900.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "56089"
+                 },
+                 {
                      "productId":  10735,
                      "nameAr":  "هيرباك ليسيون2%100 ملل اسبراى",
                      "company":  "مينافارم",
@@ -293,16 +313,6 @@
                      "code":  "49861"
                  },
                  {
-                     "productId":  51627,
-                     "nameAr":  "بليموكورت 0.5 مجم  مل 20 فيال",
-                     "company":  "دريمكس-فارما اوفرسيز",
-                     "balance":  0.00,
-                     "publicPrice":  752.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  2,
-                     "code":  "51627"
-                 },
-                 {
                      "productId":  35448,
                      "nameAr":  "اتروفنت 500 مجم 20 امبولة 2 مل",
                      "company":  "بورنجر انجلهايم",
@@ -391,6 +401,16 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "47983"
+                 },
+                 {
+                     "productId":  51627,
+                     "nameAr":  "بليموكورت 0.5 مجم  مل 20 فيال",
+                     "company":  "دريمكس-فارما اوفرسيز",
+                     "balance":  0.00,
+                     "publicPrice":  752.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  3,
+                     "code":  "51627"
                  },
                  {
                      "productId":  56857,
