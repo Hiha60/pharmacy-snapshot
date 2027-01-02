@@ -1,5 +1,5 @@
 {
-    "generatedAt":  "2027-01-02T14:00:10.6991633+02:00",
+    "generatedAt":  "2027-01-02T16:00:10.8504111+02:00",
     "branch":  "all",
     "rows":  [
                  {
@@ -13,56 +13,6 @@
                      "code":  "19527"
                  },
                  {
-                     "productId":  49977,
-                     "nameAr":  "اتوريزا 10 /20مجم 21 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  0.00,
-                     "publicPrice":  141.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49977"
-                 },
-                 {
-                     "productId":  47094,
-                     "nameAr":  "اليكا ام كريم 30 جم",
-                     "company":  "جمجوم فارما",
-                     "balance":  0.00,
-                     "publicPrice":  52.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "47094"
-                 },
-                 {
-                     "productId":  56229,
-                     "nameAr":  "اندوبوكسيتين 60 مجم 6 قرص",
-                     "company":  "الاندلس",
-                     "balance":  0.00,
-                     "publicPrice":  116.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "56229"
-                 },
-                 {
-                     "productId":  55667,
-                     "nameAr":  "اوميز 40مجم 20 كبسولة",
-                     "company":  "الفرعونية",
-                     "balance":  0.00,
-                     "publicPrice":  130.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55667"
-                 },
-                 {
-                     "productId":  6544,
-                     "nameAr":  "ايرونيل120 ملل شراب",
-                     "company":  "سيديكو",
-                     "balance":  0.00,
-                     "publicPrice":  29.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "6544"
-                 },
-                 {
                      "productId":  28888,
                      "nameAr":  "ايزيس ينسون 12  كيس",
                      "company":  "ايزيس",
@@ -71,16 +21,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "28888"
-                 },
-                 {
-                     "productId":  56905,
-                     "nameAr":  "ايفيروز 120ملي شراب مكمل غذائى ",
-                     "company":  "تاج فارما",
-                     "balance":  0.00,
-                     "publicPrice":  75.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "56905"
                  },
                  {
                      "productId":  51920,
@@ -93,16 +33,6 @@
                      "code":  "51920"
                  },
                  {
-                     "productId":  48348,
-                     "nameAr":  "بريدوكايين كريم 15 جم",
-                     "company":  "جلوبال ناب",
-                     "balance":  0.00,
-                     "publicPrice":  32.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "48348"
-                 },
-                 {
                      "productId":  51628,
                      "nameAr":  "بليموكورت 0.25مجم  مل 20 فيال",
                      "company":  "استرا زينيكا",
@@ -111,36 +41,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "51628"
-                 },
-                 {
-                     "productId":  23039,
-                     "nameAr":  "بنتازول 40 جم 14 اقراص",
-                     "company":  "سوفاليو",
-                     "balance":  0.00,
-                     "publicPrice":  104.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "23039"
-                 },
-                 {
-                     "productId":  47823,
-                     "nameAr":  "جليمات فورت  30 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  0.00,
-                     "publicPrice":  66.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "47823"
-                 },
-                 {
-                     "productId":  54737,
-                     "nameAr":  "جيسترانيل 21 قرص",
-                     "company":  "اكاديما انترناشيونال تريدينج",
-                     "balance":  0.00,
-                     "publicPrice":  54.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "54737"
                  },
                  {
                      "productId":  56913,
@@ -153,26 +53,6 @@
                      "code":  "56913"
                  },
                  {
-                     "productId":  55108,
-                     "nameAr":  "دانوبرازول 40 مجم 7 اكياس",
-                     "company":  "يوتوبيا",
-                     "balance":  0.00,
-                     "publicPrice":  42.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55108"
-                 },
-                 {
-                     "productId":  56223,
-                     "nameAr":  "ديكلوبرو 50 جم 1% جيل",
-                     "company":  "ساندوز",
-                     "balance":  0.00,
-                     "publicPrice":  52.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "56223"
-                 },
-                 {
                      "productId":  49326,
                      "nameAr":  "ريجو 250 مللى شامبو",
                      "company":  "جلوبال",
@@ -181,16 +61,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "49326"
-                 },
-                 {
-                     "productId":  46883,
-                     "nameAr":  "زنك اوليف كريم 75 جم",
-                     "company":  "مهن طبية",
-                     "balance":  0.00,
-                     "publicPrice":  95.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "46883"
                  },
                  {
                      "productId":  49846,
@@ -203,36 +73,6 @@
                      "code":  "49846"
                  },
                  {
-                     "productId":  52632,
-                     "nameAr":  "سترونج فيل  شامبو  للشعر",
-                     "company":  "باركفيل",
-                     "balance":  0.00,
-                     "publicPrice":  185.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "52632"
-                 },
-                 {
-                     "productId":  53013,
-                     "nameAr":  "سولباسيف 1500 مجم فيال",
-                     "company":  "ادفو كيور",
-                     "balance":  0.00,
-                     "publicPrice":  123.0000,
-                     "orderQty":  4.00,
-                     "groupRank":  0,
-                     "code":  "53013"
-                 },
-                 {
-                     "productId":  56449,
-                     "nameAr":  "سيدرال فوليك 20 كيس",
-                     "company":  "سيد",
-                     "balance":  0.00,
-                     "publicPrice":  300.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "56449"
-                 },
-                 {
                      "productId":  49208,
                      "nameAr":  "سينلرج 20 قرص",
                      "company":  "ايفا فارما",
@@ -241,116 +81,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "49208"
-                 },
-                 {
-                     "productId":  30735,
-                     "nameAr":  "فلاجيل 500 مج 20 اقراص",
-                     "company":  "افنتس",
-                     "balance":  0.00,
-                     "publicPrice":  34.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "30735"
-                 },
-                 {
-                     "productId":  47939,
-                     "nameAr":  "فليكتور 50 مجم 30 كبسول",
-                     "company":  "ماركيرل1",
-                     "balance":  0.00,
-                     "publicPrice":  87.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "47939"
-                 },
-                 {
-                     "productId":  6854,
-                     "nameAr":  "كابوتين 25 مجم 20 ق",
-                     "company":  "سكويب",
-                     "balance":  0.00,
-                     "publicPrice":  32.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "6854"
-                 },
-                 {
-                     "productId":  51591,
-                     "nameAr":  "كوليروز 10  مجم 21 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  0.00,
-                     "publicPrice":  102.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "51591"
-                 },
-                 {
-                     "productId":  53703,
-                     "nameAr":  "ليفكتيفان شراب 120 مل",
-                     "company":  "جلين مارك",
-                     "balance":  0.00,
-                     "publicPrice":  39.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "53703"
-                 },
-                 {
-                     "productId":  57471,
-                     "nameAr":  "مايفى بونز 60 قطعة ",
-                     "company":  "نرهادو",
-                     "balance":  0.00,
-                     "publicPrice":  460.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57471"
-                 },
-                 {
-                     "productId":  55947,
-                     "nameAr":  "نوتوسيل120 ملل  معلق",
-                     "company":  "كيما فارم",
-                     "balance":  0.00,
-                     "publicPrice":  71.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55947"
-                 },
-                 {
-                     "productId":  53769,
-                     "nameAr":  "نوستيفيكس 0.5 مجم 2 قرص",
-                     "company":  "ماركيرل",
-                     "balance":  0.00,
-                     "publicPrice":  68.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "53769"
-                 },
-                 {
-                     "productId":  50458,
-                     "nameAr":  "هارفى صابون 80 جم",
-                     "company":  "روفاميد",
-                     "balance":  0.00,
-                     "publicPrice":  35.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "50458"
-                 },
-                 {
-                     "productId":  56240,
-                     "nameAr":  "امباكوزا بلس 25/5 مجم  30 قرص مغلف",
-                     "company":  "ايفا",
-                     "balance":  0.33,
-                     "publicPrice":  357.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "56240"
-                 },
-                 {
-                     "productId":  49365,
-                     "nameAr":  "رواكول 45 كبسول",
-                     "company":  "امون",
-                     "balance":  0.33,
-                     "publicPrice":  93.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49365"
                  },
                  {
                      "productId":  52827,
@@ -363,16 +93,6 @@
                      "code":  "52827"
                  },
                  {
-                     "productId":  29276,
-                     "nameAr":  "كولوفيرين د 135 مجم 40 مجم 30 قرص",
-                     "company":  "كيما فارم",
-                     "balance":  0.33,
-                     "publicPrice":  105.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "29276"
-                 },
-                 {
                      "productId":  55154,
                      "nameAr":  "كونكور املو 5/5مج 30 قرص",
                      "company":  "ايفا فارما",
@@ -381,16 +101,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55154"
-                 },
-                 {
-                     "productId":  57043,
-                     "nameAr":  "ليناجينتا بلاس  بلس 25/5 مجم  30 قرص مغلف",
-                     "company":  "ايفا",
-                     "balance":  0.33,
-                     "publicPrice":  349.5000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "57043"
                  },
                  {
                      "productId":  57452,
@@ -423,16 +133,6 @@
                      "code":  "16255"
                  },
                  {
-                     "productId":  20171,
-                     "nameAr":  "بيوفيت 12 ديبو امبول  2 امبولة",
-                     "company":  "مهن طبية",
-                     "balance":  0.50,
-                     "publicPrice":  28.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "20171"
-                 },
-                 {
                      "productId":  55896,
                      "nameAr":  "دلزوسين600 مجم 6 قرص",
                      "company":  "دلتا فارم",
@@ -441,46 +141,6 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "55896"
-                 },
-                 {
-                     "productId":  55872,
-                     "nameAr":  "فلوبرازول 40 مجم 14 كبسولة",
-                     "company":  "ايه يو جى",
-                     "balance":  0.50,
-                     "publicPrice":  118.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55872"
-                 },
-                 {
-                     "productId":  21405,
-                     "nameAr":  "فيروجلوبين 30 ك",
-                     "company":  "فيتابيوتيك",
-                     "balance":  0.50,
-                     "publicPrice":  210.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "21405"
-                 },
-                 {
-                     "productId":  48362,
-                     "nameAr":  "ميجاموكس 625مجم  14 اقراص",
-                     "company":  "الحكمة",
-                     "balance":  0.50,
-                     "publicPrice":  143.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "48362"
-                 },
-                 {
-                     "productId":  49145,
-                     "nameAr":  "نيوروجلوبنتين300 مجم 30 كبسولة",
-                     "company":  "جلوبال ناب",
-                     "balance":  0.50,
-                     "publicPrice":  111.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49145"
                  },
                  {
                      "productId":  18985,
@@ -533,26 +193,6 @@
                      "code":  "48034"
                  },
                  {
-                     "productId":  54840,
-                     "nameAr":  "فوربيودس استنشاق 60  كبسولة جديد",
-                     "company":  "العامرية",
-                     "balance":  0.67,
-                     "publicPrice":  334.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "54840"
-                 },
-                 {
-                     "productId":  49860,
-                     "nameAr":  "كلوفاتيل 30 قرص",
-                     "company":  "ماش",
-                     "balance":  0.67,
-                     "publicPrice":  63.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49860"
-                 },
-                 {
                      "productId":  56278,
                      "nameAr":  "مافيلور بلس 5/12.5 مجم 30 قرص",
                      "company":  "مالتىايبكس",
@@ -563,24 +203,24 @@
                      "code":  "56278"
                  },
                  {
-                     "productId":  22157,
-                     "nameAr":  "ريفو 320 مجم 200 اقراص",
-                     "company":  "العربية",
-                     "balance":  0.95,
-                     "publicPrice":  141.0000,
+                     "productId":  10735,
+                     "nameAr":  "هيرباك ليسيون2%100 ملل اسبراى",
+                     "company":  "مينافارم",
+                     "balance":  1.00,
+                     "publicPrice":  164.0000,
                      "orderQty":  1.00,
                      "groupRank":  0,
-                     "code":  "22157"
+                     "code":  "10735"
                  },
                  {
-                     "productId":  55961,
-                     "nameAr":  " جليم ميكس كريم تفتيح 50جم ",
-                     "company":  "البافارم",
-                     "balance":  0.00,
-                     "publicPrice":  110.0000,
+                     "productId":  53013,
+                     "nameAr":  "سولباسيف 1500 مجم فيال",
+                     "company":  "ادفو كيور",
+                     "balance":  3.00,
+                     "publicPrice":  123.0000,
                      "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "55961"
+                     "groupRank":  0,
+                     "code":  "53013"
                  },
                  {
                      "productId":  49836,
@@ -603,34 +243,14 @@
                      "code":  "29814"
                  },
                  {
-                     "productId":  47801,
-                     "nameAr":  "هيرو بيبى 1 تركيبة حليب للرضع",
-                     "company":  "هيرو",
-                     "balance":  0.00,
-                     "publicPrice":  284.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "47801"
-                 },
-                 {
-                     "productId":  50218,
-                     "nameAr":  "تلفاست 180 مجم   20 اقراص",
-                     "company":  "افينتيس فارما",
+                     "productId":  49145,
+                     "nameAr":  "نيوروجلوبنتين300 مجم 30 كبسولة",
+                     "company":  "جلوبال ناب",
                      "balance":  0.50,
-                     "publicPrice":  160.0000,
+                     "publicPrice":  111.0000,
                      "orderQty":  1.00,
                      "groupRank":  1,
-                     "code":  "50218"
-                 },
-                 {
-                     "productId":  56648,
-                     "nameAr":  "جينو كومبوند 20 قرص",
-                     "company":  "ايفا فارما",
-                     "balance":  0.50,
-                     "publicPrice":  296.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  1,
-                     "code":  "56648"
+                     "code":  "49145"
                  },
                  {
                      "productId":  10466,
@@ -681,16 +301,6 @@
                      "orderQty":  1.00,
                      "groupRank":  2,
                      "code":  "51627"
-                 },
-                 {
-                     "productId":  27249,
-                     "nameAr":  "ميجاموكس 1جم اقراص",
-                     "company":  "الحكمة",
-                     "balance":  0.00,
-                     "publicPrice":  178.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  2,
-                     "code":  "27249"
                  },
                  {
                      "productId":  35448,
@@ -771,16 +381,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "26524"
-                 },
-                 {
-                     "productId":  30723,
-                     "nameAr":  "بانادول اكسترا  48 قرص",
-                     "company":  "سميث كلاين بيكام",
-                     "balance":  0.00,
-                     "publicPrice":  116.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "30723"
                  },
                  {
                      "productId":  47983,
@@ -971,16 +571,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "52844"
-                 },
-                 {
-                     "productId":  53651,
-                     "nameAr":  "لوبريكف شراب 100 مل",
-                     "company":  "اتيكوفارما",
-                     "balance":  0.00,
-                     "publicPrice":  45.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "53651"
                  },
                  {
                      "productId":  52843,
