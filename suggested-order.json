@@ -1,17 +1,7 @@
 {
-    "generatedAt":  "2027-01-02T12:00:17.1921385+02:00",
+    "generatedAt":  "2027-01-02T14:00:10.6991633+02:00",
     "branch":  "all",
     "rows":  [
-                 {
-                     "productId":  55961,
-                     "nameAr":  " جليم ميكس كريم تفتيح 50جم ",
-                     "company":  "البافارم",
-                     "balance":  0.00,
-                     "publicPrice":  110.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "55961"
-                 },
                  {
                      "productId":  19527,
                      "nameAr":  "اتروفنت 250 ميكروجرام فيال",
@@ -71,6 +61,16 @@
                      "orderQty":  1.00,
                      "groupRank":  0,
                      "code":  "6544"
+                 },
+                 {
+                     "productId":  28888,
+                     "nameAr":  "ايزيس ينسون 12  كيس",
+                     "company":  "ايزيس",
+                     "balance":  0.00,
+                     "publicPrice":  20.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "28888"
                  },
                  {
                      "productId":  56905,
@@ -353,6 +353,16 @@
                      "code":  "49365"
                  },
                  {
+                     "productId":  52827,
+                     "nameAr":  "فوميبريك 30  قرص مغلف",
+                     "company":  "ماركيرل",
+                     "balance":  0.33,
+                     "publicPrice":  66.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  0,
+                     "code":  "52827"
+                 },
+                 {
                      "productId":  29276,
                      "nameAr":  "كولوفيرين د 135 مجم 40 مجم 30 قرص",
                      "company":  "كيما فارم",
@@ -563,24 +573,14 @@
                      "code":  "22157"
                  },
                  {
-                     "productId":  49861,
-                     "nameAr":  "ميلانوفرى كريم تفتيح بشرة 30جرام",
-                     "company":  "ميلانو فارما",
-                     "balance":  1.00,
-                     "publicPrice":  74.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  0,
-                     "code":  "49861"
-                 },
-                 {
-                     "productId":  51548,
-                     "nameAr":  "تريتوالس 40 مجم 14 كبسول",
-                     "company":  "جلوبال",
+                     "productId":  55961,
+                     "nameAr":  " جليم ميكس كريم تفتيح 50جم ",
+                     "company":  "البافارم",
                      "balance":  0.00,
-                     "publicPrice":  54.0000,
+                     "publicPrice":  110.0000,
                      "orderQty":  1.00,
                      "groupRank":  1,
-                     "code":  "51548"
+                     "code":  "55961"
                  },
                  {
                      "productId":  49836,
@@ -661,6 +661,16 @@
                      "orderQty":  1.00,
                      "groupRank":  1,
                      "code":  "47731"
+                 },
+                 {
+                     "productId":  49861,
+                     "nameAr":  "ميلانوفرى كريم تفتيح بشرة 30جرام",
+                     "company":  "ميلانو فارما",
+                     "balance":  1.00,
+                     "publicPrice":  74.0000,
+                     "orderQty":  1.00,
+                     "groupRank":  1,
+                     "code":  "49861"
                  },
                  {
                      "productId":  51627,
@@ -763,16 +773,6 @@
                      "code":  "26524"
                  },
                  {
-                     "productId":  28888,
-                     "nameAr":  "ايزيس ينسون 12  كيس",
-                     "company":  "ايزيس",
-                     "balance":  0.00,
-                     "publicPrice":  20.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "28888"
-                 },
-                 {
                      "productId":  30723,
                      "nameAr":  "بانادول اكسترا  48 قرص",
                      "company":  "سميث كلاين بيكام",
@@ -781,16 +781,6 @@
                      "orderQty":  1.00,
                      "groupRank":  3,
                      "code":  "30723"
-                 },
-                 {
-                     "productId":  49288,
-                     "nameAr":  "بانتين شامبو 180 مل",
-                     "company":  "كيما فارم",
-                     "balance":  0.00,
-                     "publicPrice":  115.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "49288"
                  },
                  {
                      "productId":  47983,
@@ -1021,16 +1011,6 @@
                      "orderQty":  2.00,
                      "groupRank":  3,
                      "code":  "35124"
-                 },
-                 {
-                     "productId":  56520,
-                     "nameAr":  "نان 1لبن اوبتى برو 400جم",
-                     "company":  "نستلة",
-                     "balance":  0.00,
-                     "publicPrice":  405.0000,
-                     "orderQty":  1.00,
-                     "groupRank":  3,
-                     "code":  "56520"
                  },
                  {
                      "productId":  57445,
